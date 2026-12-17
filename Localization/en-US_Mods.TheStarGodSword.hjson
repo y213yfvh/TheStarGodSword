@@ -1,0 +1,1629 @@
+Items: {
+	BeginStarSword: {
+		DisplayName: Beginner Star Sword
+		Tooltip: As the most basic sword, all stats are at their minimum.
+	}
+
+	OldStarSword: {
+		DisplayName: Old Star Sword
+		Tooltip: A star sword with an ancient recipe, average stats.
+	}
+
+	StarRod: {
+		DisplayName: Star Rod
+		Tooltip: Summons a falling star 1200 pixels above the mouse cursor
+	}
+
+	StarLauncher: {
+		DisplayName: Star Launcher
+		Tooltip: Directly fires a star projectile toward the cursor
+	}
+
+	MultiStarLauncher: {
+		DisplayName: Multi Star Launcher
+		Tooltip: Fires 3 star projectiles with 15 degrees between adjacent stars
+	}
+
+	SmartStarRod: {
+		DisplayName: Smart Star Rod
+		Tooltip: Summons a smart star from above the cursor that deflects toward the nearest enemy after traveling 300 pixels
+	}
+
+	SmartMultiStarLauncher: {
+		DisplayName: Smart Multi Star Launcher
+		Tooltip: Directly fires 3 smart stars with 15 degrees between adjacent stars
+	}
+
+	MagicEnergyCrystal: {
+		DisplayName: Magic Energy Crystal
+		Tooltip:
+			'''
+			Turns star armor set effects into magic bonuses:
+			Auto-summon stars -> magic damage becomes a higher % of the original and increased magic crit chance
+			Co-op star attacks -> reduced mana cost and increased max mana
+			Bonuses scale with star armor set tier
+			Reduces defense by 30% of total head, body, and leg armor defense (rounded down)
+			Reduces all non-magic damage by 50%
+			'''
+	}
+
+	BloodCrystal: {
+		DisplayName: Blood Crystal
+		Tooltip:
+			'''
+			Increases defense by 8% of total head, body, and leg armor defense (rounded up)
+			When wearing star armor: increases maximum life by a certain amount
+			When wearing star armor: auto-summon star interval becomes 40 frames
+			When wearing star armor: co-op star attack damage +20%
+			Reduces all non-melee damage by 50%
+			'''
+	}
+
+	PrecisionCrystal: {
+		DisplayName: Precision Crystal
+		Tooltip:
+			'''
+			Reduces defense by 10% of total head, body, and leg armor defense (rounded down)
+			Star armor set's all-damage bonus becomes doubled ranged damage
+			Also grants ranged crit chance equal to the set's all-damage bonus
+			Reduces all non-ranged damage by 50%
+			'''
+	}
+
+	InitialCrystal: {
+		DisplayName: Initial Crystal
+		Tooltip:
+			'''
+			Only works while wearing vanilla armor (no modded armor pieces)
+			All damage x1.25
+			+8% critical strike chance
+			+8% attack speed
+			'''
+	}
+
+	DominationCrystal: {
+		DisplayName: Domination Crystal
+		Tooltip:
+			'''
+			Reduces defense by 45% of total armor defense (rounded down)
+			While wearing star armor: the auto and co-op stars become smart minions that use no minion slots
+			While wearing star armor: grants bonus minion slots and summon damage based on the armor tier
+			Reduces all non-summon damage by 80%
+			+30% whip range
+			'''
+	}
+
+	StellarCrystalPedestal: {
+		DisplayName: Star Crystal Slot
+		Tooltip: Permanently unlocks a dedicated star crystal slot (once per character)
+		Unlocked: Star crystal slot unlocked!
+		AlreadyUnlocked: (This character has already unlocked the star crystal slot)
+	}
+
+	StarCore: {
+		DisplayName: Star Core
+		Tooltip:
+			'''
+			+10% movement speed
+			+5 defense
+			+8% damage
+			Certain stats are enhanced when holding star weapons
+			'''
+	}
+
+	StarCorePro: {
+		DisplayName: Star Core 2.0
+		Tooltip:
+			'''
+			+10% movement speed
+			+5 defense
+			+10% damage
+			+5% critical strike chance
+			Certain stats are enhanced when holding star weapons
+			'''
+	}
+
+	StarTravel: {
+		DisplayName: Star Chestplate
+		Tooltip:
+			'''
+			+4% damage
+			+4% critical strike chance
+			'''
+	}
+
+	StarTravelHelmet: {
+		DisplayName: Star Helmet
+		Tooltip:
+			'''
+			+5% critical strike chance
+			Slightly increased life regeneration
+			'''
+	}
+
+	StarTravelLeggings: {
+		DisplayName: Star Leggings
+		Tooltip: +10% movement speed
+	}
+
+	FireStarSword: {
+		DisplayName: Mars Sword
+		Tooltip: Which Mars? The planet or...?
+	}
+
+	BeginStarGun: {
+		DisplayName: Beginner Star Gun
+		Tooltip:
+			'''
+			33% chance to not consume ammo
+			As the most basic gun, all stats are at their minimum.
+			'''
+	}
+
+	OriginalStarSword: {
+		DisplayName: Original Star Sword
+		Tooltip: The older, the stronger. Devolution theory.
+	}
+
+	Origin: {
+		DisplayName: Origin
+		Tooltip:
+			'''
+			The power of the stars scattered across the land
+			Entering the bodies of some creatures
+			Everything begins anew...
+			'''
+	}
+
+	StarMiniGun: {
+		DisplayName: Star Minigun
+		Tooltip:
+			'''
+			67% chance to not consume ammo
+			Ignores 25 defense
+			Astonishing fire rate
+			'''
+	}
+
+	StarMiniGunEnd: {
+		DisplayName: Ultimate Star Minigun
+		Tooltip:
+			'''
+			67% chance to not consume ammo
+			Ignores 55 defense
+			1260 Platinum Bars
+			10800 Obsidian
+			1740 Stars
+			Nearly draining the world's basic resources
+			In exchange for stats far beyond its tier
+			Can anyone truly obtain this without helper mods or cheats?
+			'''
+	}
+
+	FollowInTheStar: {
+		DisplayName: Follow In The Star
+		Tooltip: Following the footsteps of the stars...
+	}
+
+	SuperStarCore: {
+		DisplayName: Super Star Core
+		Tooltip:
+			'''
+			+20% movement speed
+			+8 defense
+			+10% damage
+			+5% critical strike chance
+			Certain stats are enhanced when holding star weapons
+			Grants all effects of Terraspark Boots
+			Higher movement speed cap
+			Immunity to fall damage
+			'''
+	}
+
+	FollowingTheStars: {
+		DisplayName: Following The Stars
+		Tooltip:
+			'''
+			+8% damage
+			+5% critical strike chance
+			Find me in the great unknown, I...
+			'''
+	}
+
+	StarCorePP: {
+		DisplayName: Star Core 3
+		Tooltip:
+			'''
+			+20% movement speed
+			+12 defense
+			+10% damage
+			+10% critical strike chance
+			Certain stats are enhanced when holding star weapons
+			Grants all effects of Terraspark Boots
+			Higher movement speed cap
+			'''
+	}
+
+	StarCorePPGOD: {
+		DisplayName: Star Core 3 · Super Mode
+		Tooltip:
+			'''
+			Grants all effects of Star Core 3
+			+20 defense
+			+500 max life
+			+10 life regeneration
+			'''
+	}
+
+	StarMiniGunEndless: {
+		DisplayName: Star Minigun · Infinite
+		Tooltip: I have no limits!
+	}
+
+	StandardStarSword: {
+		DisplayName: Standard Star Sword
+		Tooltip: A star sword designed to standard specifications, with standard stats.
+	}
+
+	StarMiniGun2: {
+		DisplayName: Star Minigun Mk II
+		Tooltip:
+			'''
+			67% chance to not consume ammo
+			Ignores 30 defense
+			Faster fire rate (right?)
+			'''
+	}
+
+	StarMiniGunTranscend: {
+		DisplayName: Star Minigun · Transcendence
+		Tooltip:
+			'''
+			67% chance to not consume ammo
+			Ignores 60 defense
+			Why does it need Lunar Fragments too?
+			'''
+	}
+
+	StarWing: {
+		DisplayName: Star Wings
+		Tooltip:
+			'''
+			Performance exceeds wings of the same tier, but the cost...
+			Are a few hundred stars too much to ask?
+			'''
+	}
+
+	StarHandgun: {
+		DisplayName: Star Handgun
+		Tooltip: Way too hard on the hands
+	}
+
+	StarHood: {
+		DisplayName: Star Hood
+		Tooltip:
+			'''
+			+10% critical strike chance
+			Slightly increased life regeneration
+			'''
+	}
+
+	TrueOriginalStarSword: {
+		DisplayName: True Original Star Sword
+		Tooltip: The previous one was actually fake...
+	}
+
+	StarShining: {
+		DisplayName: Star Shining
+		Tooltip:
+			'''
+			+15% movement speed
+			+5% damage
+			'''
+	}
+
+	StarMiniGun3: {
+		DisplayName: Star Minigun Mk III
+		Tooltip:
+			'''
+			67% chance to not consume ammo
+			Ignores 30 defense
+			Projectiles home in on enemies before first impact
+			The power of Chlorophyte
+			'''
+	}
+
+	BrightStarSword: {
+		DisplayName: Bright Star Sword
+		Tooltip:
+			'''
+			Melee hits spawn 3 additional projectiles
+			Melee damage is quite high, but still hard to land
+			'''
+	}
+
+	StarArmor: {
+		DisplayName: Star Armor
+		Tooltip:
+			'''
+			+12% damage
+			+8% critical strike chance
+			'''
+	}
+
+	StarCorePPP: {
+		DisplayName: Star Core 4
+		Tooltip:
+			'''
+			+20% movement speed
+			+12 defense
+			+10% damage
+			+10% critical strike chance
+			Ignores 5 defense
+			Certain stats are enhanced when holding star weapons
+			Grants all effects of Star Core 3
+			Grants all effects of Charm of Myths and Cross Necklace
+			'''
+	}
+
+	StarCorePPPGOD: {
+		DisplayName: Star Core 4 · Super Mode
+		Tooltip:
+			'''
+			Grants all effects of Star Core 4
+			+700 max life
+			+20 defense
+			+10 life regeneration per second
+			'''
+	}
+
+	StarWingPro: {
+		DisplayName: Star Wings Pro
+		Tooltip: Allows special horizontal flight
+	}
+
+	FusionStarSword: {
+		DisplayName: Fusion Star Sword
+		Tooltip: Immensely powerful, terrifyingly strong
+	}
+
+	StarMiniGun4: {
+		DisplayName: Star Minigun Mk IV
+		Tooltip:
+			'''
+			Ignores 40 defense
+			Critical strike chance is finally higher
+			'''
+	}
+
+	StarHandgun2: {
+		DisplayName: Star Handgun Mk II
+		Tooltip: Still hard on the hands, but at least it has homing now
+	}
+
+	StarGatherer: {
+		DisplayName: Star Gatherer
+		Tooltip: Using it during the day will cause the stars to vanish, and it enters a one-day cooldown.
+	}
+
+	FallenStarOreItem: {
+		DisplayName: Fallen Star Ore
+		Tooltip:
+			'''
+			Fallen stars that dissipate at dawn seep into the earth
+			After the Moon Lord's death, they gather once more
+			Mixing with stone, they form Fallen Star Ore
+			'''
+	}
+
+	FallenStarBar: {
+		DisplayName: Fallen Star Bar
+		Tooltip:
+			'''
+			An undeniably supreme material
+			You can feel the star power within yearning to return to the sky
+			But you sense their return may bring some calamity
+			'''
+	}
+
+	TrueStarArmor: {
+		DisplayName: True Star Armor
+		Tooltip:
+			'''
+			+15% damage
+			+10% critical strike chance
+			'''
+	}
+
+	TrueStarHood: {
+		DisplayName: True Star Hood
+		Tooltip:
+			'''
+			+10% critical strike chance
+			Greatly increased life regeneration
+			'''
+	}
+
+	TrueStarLeggings: {
+		DisplayName: True Star Leggings
+		Tooltip:
+			'''
+			+20% movement speed
+			+10% damage
+			'''
+	}
+
+	StarMiniGun5: {
+		DisplayName: Star Minigun Mk V
+		Tooltip:
+			'''
+			Ignores 60 defense
+			More bullets fired
+			'''
+	}
+
+	StarMiniGun5Furious: {
+		DisplayName: Star Minigun Mk V · Furious
+		Tooltip:
+			'''
+			Ignores 60 defense
+			Even faster fire rate, but no homing at all
+			'''
+	}
+
+	UniverseStarSword: {
+		DisplayName: Universe Star Sword
+		Tooltip:
+			'''
+			Solar Fragments, Luminite Bars, Fallen Star Bars
+			The power of Sun, Moon, and Stars
+			Melee hits spawn a black hole
+			Inflicts a debuff that reduces enemy defense to zero and deals massive damage over time
+			'''
+	}
+
+	StarCaller: {
+		DisplayName: Star Flight Device
+		Tooltip:
+			'''
+			A device meant to send the stars back
+			But something ominous seems to loom...
+			'''
+	}
+
+	StarBeingCaller: {
+		DisplayName: Stellar Beacon
+		Tooltip:
+			'''
+			After the death of the Stellar Core
+			the remnants of its power scattered across the world
+			causing some lifeforms to mutate
+			'''
+	}
+
+	StarRusherCaller: {
+		DisplayName: Star Rusher Beacon
+		Tooltip:
+			'''
+			Summons the Star Rusher
+			An incredibly fast monster
+			Accessories that greatly increase speed are recommended for this fight
+			A fish?
+			Nah.
+			'''
+	}
+
+	StellarDestroyerCaller: {
+		DisplayName: Star Bait
+		Tooltip:
+			'''
+			Summons the Stellar Seeker
+			A post-Moon Lord mechanical worm whose body barely takes damage
+			Only its head and tail are truly exposed
+			'''
+	}
+
+	MutantEyeCaller: {
+		DisplayName: Mutated Eye
+		Tooltip:
+			'''
+			Summons the Mutant Eye
+			An eyeball monster revived for unknown reasons
+			'''
+	}
+
+	ResonanceStar: {
+		DisplayName: Resonance Star
+		Tooltip:
+			'''
+			Use it underground or in the caverns
+			Summons the Hidden Energy
+			'''
+	}
+
+	StellarPillarCaller: {
+		DisplayName: Stellar Pillar Beacon
+		Tooltip:
+			'''
+			Summons the Stellar Pillar
+			It will summon three elite guardians
+			'''
+	}
+
+	StellarFragment: {
+		DisplayName: Stellar Fragment
+		Tooltip: Contains dense star power
+	}
+
+	StellarBoulderItem: {
+		DisplayName: Stellar Boulder
+		Tooltip: A placeable Stellar Boulder
+	}
+
+	StellarCorePet: {
+		DisplayName: Stellar Core Pet
+		Tooltip: Looks like an egg
+	}
+
+	StellarBurst: {
+		DisplayName: Stellar Burst
+		Tooltip: Stars explode on enemy hit, spawning several fragments
+	}
+
+	StellarParry: {
+		DisplayName: Stellar Guardian
+		Tooltip: Right-click to parry for 0.5s, reduces cooldown by 3s and unleashes a shockwave on success
+	}
+
+	StellarBurstParry: {
+		DisplayName: Combined Starburst
+		Tooltip:
+			'''
+			Left-click: swings and fires bursting star fragments
+			Right-click: parry for 0.5s; a successful parry unleashes a stellar shockwave and reduces cooldown
+			'''
+	}
+
+	StellarDagger: {
+		DisplayName: Stellar Dagger
+		Tooltip: Throws homing stars that burst into a shower of stars on hit
+	}
+
+	StellarBow: {
+		DisplayName: Stellar Bow
+		Tooltip: Fires 5 arrows at once; the center arrow is a star arrow that bursts into a shower of stars on hit
+	}
+
+	StellarCannon: {
+		DisplayName: Stellar Cannon
+		Tooltip:
+			'''
+			Fires homing cosmic stars
+			Explodes on hit, damaging nearby enemies for 50% damage and splitting into smaller homing stars
+			The smaller stars home in on enemies and burst into fragments on hit
+			'''
+	}
+
+	FireballCannon: {
+		DisplayName: Fireball Cannon
+		Tooltip: Fires a homing fireball; on hit creates a lingering fireball that burns enemies
+	}
+
+	StellarMask: {
+		DisplayName: Stellar Core Mask
+		Tooltip: A mysterious yellow face
+	}
+
+	StellarRelic: {
+		DisplayName: Stellar Core Relic
+		Tooltip: ""
+	}
+
+	StellarTreasureBag: {
+		DisplayName: Stellar Core Treasure Bag
+		Tooltip: ""
+	}
+
+	StellarTrophy: {
+		DisplayName: Stellar Core Trophy
+		Tooltip: ""
+	}
+
+	GodCannon: {
+		DisplayName: God Cannon
+		Tooltip: God Cannon
+	}
+
+	BlackHoleCannon: {
+		DisplayName: Black Hole Cannon
+		Tooltip:
+			'''
+			Charge up to fire a black hole
+			Full charge takes a long time, but deals extremely high damage
+			'''
+	}
+
+	StellarChaosCodex: {
+		DisplayName: Stellar Chaos Codex
+		Tooltip:
+			'''
+			Randomly unleashes one of eight stellar attacks
+			Damage isn't high, but it applies debuffs to enemies
+			Funny enough, none of its projectiles deal magic damage
+			'''
+	}
+
+	TrueUniverseStarSword: {
+		DisplayName: True Universe Star Sword
+		Tooltip:
+			'''
+			Melee hits spawn a black hole
+			Right-click to enter Quasar Burst for 5 seconds, 20 second cooldown
+			During the burst, all attacks switch to quasar mode
+			Each melee hit reduces cooldown by 2 seconds
+			The power of the universe
+			'''
+	}
+
+	StarMiniGunOmega: {
+		DisplayName: Star Minigun · Omega
+		Tooltip:
+			'''
+			Mysterious name...
+			An even more powerful minigun
+			'''
+	}
+
+	StarHandgun15: {
+		DisplayName: Star Handgun Mk I.V
+		Tooltip: A form between the first and second generation
+	}
+
+	StarHandgun3: {
+		DisplayName: Star Handgun Mk III
+		Tooltip: Still hard on the hands
+	}
+
+	StarHandgun4: {
+		DisplayName: Star Handgun Mk IV
+		Tooltip:
+			'''
+			Still hard on the hands
+			Why doesn't it use stars as ammo?
+			'''
+	}
+
+	SupernovaCannon: {
+		DisplayName: Supernova Cannon
+		Tooltip:
+			'''
+			Fires three stars at once
+			Are a few hundred stars too much to ask?
+			'''
+	}
+
+	InvisibleEnergyLauncher: {
+		DisplayName: Invisible Energy Launcher
+		Tooltip:
+			'''
+			Uses fallen stars as ammo
+			Fires homing invisible energy shots
+			Pierces 3 enemies, damage decays per hit
+			This really isn't a magic weapon, is it?
+			'''
+	}
+
+	BulletRain: {
+		DisplayName: Bullet Rain
+		Tooltip:
+			'''
+			Ignores 40 defense
+			Bullets rain down from the sky
+			'''
+	}
+
+	HiddenEnergyWhip: {
+		DisplayName: Invisible Energy Whip
+		Tooltip:
+			'''
+			Ignores 25 defense
+			Hits apply a debuff that increases melee and summon damage taken
+			Enemies hit by melee/summon projectiles spawn additional homing projectiles
+			"Is this melee or ranged?"
+			'''
+	}
+
+	HiddenBlade: {
+		DisplayName: Hidden Blade
+		Tooltip:
+			'''
+			Right click to teleport toward the cursor with brief invincibility
+			Right click again during invincibility to teleport back
+			'''
+	}
+
+	HiddenEnergyBlade: {
+		DisplayName: Hidden Energy Blade
+		Tooltip:
+			'''
+			Right click to teleport toward the cursor with brief invincibility
+			Right click again during invincibility to teleport back
+			Left click unleashes spinning energy slashes instead of a melee swing
+			'''
+	}
+
+	StarCoreStellar: {
+		DisplayName: Star Core 5
+		Tooltip:
+			'''
+			+20% movement speed
+			+18 defense
+			+10% damage
+			+15% critical strike chance
+			Ignores 10 defense
+			Certain stats are enhanced when holding star weapons
+			Grants all effects of Star Core 4
+			Grants all effects of Frozen Shield
+			'''
+	}
+
+	StarCoreStellarGOD: {
+		DisplayName: Star Core 5 · Super Mode
+		Tooltip:
+			'''
+			Grants all effects of Star Core 5
+			+700 max life
+			+20 defense
+			+10 life regeneration per second
+			Grants 30% damage reduction
+			'''
+	}
+
+	StarCoreFast: {
+		DisplayName: Star Core Fast
+		Tooltip:
+			'''
+			Greatly increases movement speed cap
+			Only has basic Star Core functions
+			Can ram enemies at high speed to deal damage
+			'''
+	}
+
+	StarCoreFastPro: {
+		DisplayName: Star Core Fast PRO
+		Tooltip:
+			'''
+			Further increases movement speed cap
+			Greatly reduces weapon damage, attack speed, and critical strike chance
+			Gains defense and damage reduction based on speed
+			Ramming enemies restores a small amount of health
+			'''
+	}
+
+	Influence: {
+		DisplayName: Influence
+		Tooltip:
+			'''
+			A pitiful lifeform, accidentally mutated by the power of the stars
+			There seem to be other monsters...
+			'''
+	}
+
+	StarLance: {
+		DisplayName: Star Lance
+		Tooltip:
+			'''
+			May pair with Star Core Fast
+			But the effect is mediocre
+			'''
+	}
+
+	StarLanceThrow: {
+		DisplayName: Star Lance · Erroneous Throw
+		Tooltip:
+			'''
+			A bizarre attack caused by buggy code
+			Deals absurd amounts of damage
+			Perhaps it can surpass even gods
+			'''
+	}
+
+	StarLaserCannon: {
+		DisplayName: Star Laser Cannon
+		Tooltip: ""
+	}
+
+	StellarJavelin: {
+		DisplayName: Stellar Javelin
+		Tooltip: An upgraded version of the Daybreak
+	}
+
+	StellarRepeater: {
+		DisplayName: Stellar Repeater
+		Tooltip:
+			'''
+			Arrows fly at incredible speeds
+			But the ammo consumption is also incredible...
+			'''
+	}
+
+	StellarSniper: {
+		DisplayName: Stellar Sniper
+		Tooltip:
+			'''
+			Projectiles have a fixed 50% critical strike chance
+			Any excess crit chance beyond 50% is converted to 5% crit damage per 1%
+			Mysteriously, it doesn't consume ammo
+			Place your bets
+			'''
+	}
+
+	Accelerate: {
+		DisplayName: Accelerate
+		Tooltip:
+			'''
+			The tail of some bug
+			Came to life after being touched by the power of the stars
+			Yet it only knows how to dash
+			'''
+	}
+
+	StarWingUltimate: {
+		DisplayName: Star Wing Ultimate
+		Tooltip:
+			'''
+			Superior flight performance
+			Hold Shift to increase horizontal deceleration
+			Disables the Stellar Dash Shield's dash while equipped
+			Fly higher...
+			'''
+	}
+
+	StellarDashShield: {
+		DisplayName: Stellar Dash Shield
+		Tooltip:
+			'''
+			Double-tap a direction to dash through enemies and deal damage
+			Grants full invincibility during the dash
+			Briefly increases damage after dashing through an enemy
+			Can dash upward or downward after defeating a certain boss
+			'''
+	}
+
+	BlueShield: {
+		DisplayName: Blue Shield
+		Tooltip:
+			'''
+			50% of damage taken is absorbed at 2x mana cost, up to 180 per 30s
+			Mana potions disabled, mana recovery has a 70% chance to fail
+			Magic damage -150% always, all damage scales with missing mana (up to 30%)
+			'''
+	}
+
+	AutoAimDevice: {
+		DisplayName: Auto Aim Device
+		Tooltip:
+			'''
+			Press configured key (default Z) to toggle auto-aim, damage -40%
+			Prioritizes highest-HP boss regardless of distance
+			Otherwise aims at nearest enemy on screen with velocity prediction
+			Lead time can be adjusted in the mod config
+			'''
+	}
+
+	StellarArrow: {
+		DisplayName: Stellar Arrow
+		Tooltip: Summons extra stars to attack enemies on hit
+	}
+
+	StellarLightBullet: {
+		DisplayName: Starlight Bullet
+		Tooltip: Inflicts Star Armor Break on hit
+	}
+
+	XxX: {
+		DisplayName: Unknown
+		Tooltip:
+			'''
+			Did you know, the Aggregate was supposed to take the form of a worm...
+			But the battle was rushed, and it was defeated before it could unleash its full power
+			...
+			But then, what is this...?
+			'''
+	}
+
+	XxXJavelin: {
+		DisplayName: Unknown Bizarre Javelin
+		Tooltip:
+			'''
+			A mysterious javelin born from an unknown power
+			When an enemy is fully impaled, new javelins will detonate all existing ones
+			Instantly dealing all remaining damage at once
+			'''
+	}
+
+	Rebirth: {
+		DisplayName: Rebirth
+		Tooltip:
+			'''
+			A certain eyeball monster was reborn by the power of stars
+			The uses of this power seem endless
+			It seems other monsters have been reborn too...
+			'''
+	}
+
+	MarsFlame: {
+		DisplayName: Mars
+		Tooltip:
+			'''
+			Spews high-energy stellar flames, consumes Gel
+			Flames pierce enemies and inflict Hellfire
+			'''
+	}
+
+	Eruption: {
+		DisplayName: Eruption
+		Tooltip:
+			'''
+			Detonates at your own center and flings fire projectiles outward
+			3 groups always fire toward the cursor
+			Another 6 fly off in random directions
+			'''
+	}
+
+	StarShortsword: {
+		DisplayName: Star Shortsword
+		Tooltip:
+			'''
+			Attacks exactly like a vanilla shortsword
+			The first enemy hit is sprayed with 6 scattered Super Star projectiles
+			'''
+	}
+
+	FlyingEye: {
+		DisplayName: Flying Eye
+		Tooltip: A stellar boomerang, up to 20 can be thrown at once
+	}
+
+	StarLaser: {
+		DisplayName: Stellar Laser
+		Tooltip:
+			'''
+			Hold to charge then fire a continuous high-energy laser
+			Ranged weapon, release to stop
+			'''
+	}
+
+	StellarClaw: {
+		DisplayName: Stellar Claw
+		Tooltip: Extremely high damage, but very short range
+	}
+
+	MutantEyePet: {
+		DisplayName: Mutant Eye Light Pet
+		Tooltip: A tiny eyeball
+	}
+
+	MutantEyeRelic: {
+		DisplayName: Mutant Eye Relic
+		Tooltip: ""
+	}
+
+	MutantEyeTreasureBag: {
+		DisplayName: Mutant Eye Treasure Bag
+		Tooltip: ""
+	}
+
+	MutantEyeTrophy: {
+		DisplayName: Mutant Eye Trophy
+		Tooltip: ""
+	}
+
+	StarReconstructor: {
+		DisplayName: Star Reconstructor
+		Tooltip: Used to craft advanced stellar items
+	}
+
+	RecallDevice: {
+		DisplayName: Locally Finite Recall Device
+		Tooltip:
+			'''
+			Records movement path for 5 seconds, then auto-rewinds and restores state
+			50% damage reduction during rewind
+			'''
+	}
+
+	LegendaryStarArmor: {
+		DisplayName: Legendary Star Armor
+		Tooltip:
+			'''
+			+15% damage
+			+10% critical strike chance
+			Set bonus: revive on death with Star Invasion
+			'''
+	}
+
+	TestSwingSword: {
+		DisplayName: Strange Star Sword
+		Tooltip: A special attack pattern
+	}
+
+	Pillar: {
+		Tooltip:
+			'''
+			A monster resembling one of the Celestial Pillars, born from the power of stars
+			Its essence is different from the Celestial Pillars
+			'''
+		DisplayName: Pillar
+	}
+
+	StarRusherGun: {
+		Tooltip:
+			'''
+			87% chance to not consume ammo
+			The fastest-firing gun; its bullets line up into a straight line
+			'''
+		DisplayName: Star Rusher Gun
+	}
+
+	Energy: {
+		DisplayName: Energy
+		Tooltip: ""
+	}
+
+	TestSlashBlade: {
+		DisplayName: Test Slash Blade
+		Tooltip: ""
+	}
+
+	TestRiftStaff: {
+		DisplayName: Test Rift Staff
+		Tooltip: ""
+	}
+}
+
+Projectiles: {
+	StarSwordProjectile.DisplayName: Star Sword Projectile
+	StarAttack.DisplayName: Star Attack
+	StarShoot.DisplayName: Star Shot
+	StarShootEndless.DisplayName: Star Shot · Infinite
+	StarSwordProjectile2.DisplayName: Star Sword Projectile 2
+	StarSwordSwingEnergy.DisplayName: Star Sword Swing Energy
+	StarShootMagic.DisplayName: Magic Star Shot
+	StarSwordSwingEnergyOfFusionStarSword.DisplayName: Blazing Star Sword Swing Energy
+	StarSwordSwingEnergyOfUniverse.DisplayName: Universe Swing Energy
+	StarSwordUniverseStar.DisplayName: Universe Star Projectile
+	BlackHoleProjectile.DisplayName: Black Hole Projectile
+	StarDustHostile.DisplayName: Pentagram Star Projectile
+	StellarCorePetProjectile.DisplayName: Stellar Core Pet
+	StarBurstProjectile.DisplayName: Stellar Burst Projectile
+	StarSwordSwingEnergyOfBurst.DisplayName: Burst Swing Energy
+	StarShortswordProjectile.DisplayName: Star Shortsword Stab
+	StarBurstSecondary.DisplayName: Stellar Burst Secondary
+	StellarDaggerProjectile.DisplayName: Small Star
+	StellarArrowProjectile.DisplayName: Star Arrow
+	StellarArrowShard.DisplayName: Star Arrow Shards
+	StellarCannonProjectile.DisplayName: Primary Stellar Cannon Projectile
+	StellarCannonSecondary.DisplayName: Secondary Stellar Cannon Projectile
+	StellarCannonTertiary.DisplayName: Tertiary Stellar Cannon Projectile
+	FireballCannonProjectile.DisplayName: Fireball Cannon Projectile
+	FireballDamageProjectile.DisplayName: Fireball Blaze
+	GodCannonShot.DisplayName: Ultimate Missile
+	BlackHoleLaunched.DisplayName: Black Hole Launched
+	QuasarBlast.DisplayName: Quasar Blast
+	QuasarFragment.DisplayName: Quasar Fragment
+	QuasarProjectile.DisplayName: Quasar Projectile
+	QuasarSwingEnergy.DisplayName: Quasar Swing Energy
+	HiddenEnergyShot.DisplayName: Hidden Energy
+	InvisibleEnergyShot.DisplayName: Invisible Energy
+	HiddenEnergyWhipProj.DisplayName: Hidden Energy Whip
+	HiddenBladeDashEffect.DisplayName: Iaijutsu Slash Effect
+	HiddenEnergyBladeSlash.DisplayName: Energy Slash
+	HiddenEnergyWhipFragment.DisplayName: Hidden Energy Fragment
+	StellarSlimeStar.DisplayName: Stellar Slime Star
+	ParrySwordVisual.DisplayName: Parry Sword Visual
+	StellarBeingProj.DisplayName: Stellar Being Proj
+	StarLanceProjectile.DisplayName: Star Lance Projectile
+	StarLanceThrownProjectile.DisplayName: Star Lance Thrown Projectile
+	StarLaserHoldout.DisplayName: Star Laser Holdout
+	StarLaserShot.DisplayName: Star Laser Shot
+	StarLaserCannonHoldout.DisplayName: Star Laser Cannon Holdout
+	StellarJavelinProjectile.DisplayName: Stellar Javelin Projectile
+	XxXJavelinProjectile.DisplayName: Xx X Javelin Projectile
+	StellarRepeaterBolt.DisplayName: Stellar Repeater Bolt
+	StellarSniperHoldout.DisplayName: Stellar Sniper Holdout
+	StellarSniperShot.DisplayName: Stellar Sniper Shot
+	StellarSniperTrail.DisplayName: Stellar Sniper Trail
+	DashImpactShockwave.DisplayName: Dash Impact Shockwave
+	BlackHoleCannonHoldout.DisplayName: Black Hole Cannon Holdout
+	ChaosCodexHoldout.DisplayName: Chaos Codex Holdout
+	MarsFlameSpark.DisplayName: Mars Flame Spark
+	FlyingEyeProjectile.DisplayName: Flying Eye Projectile
+	MutantEyePetProjectile.DisplayName: Mutant Eye Pet Projectile
+	StellarAmmoArrow.DisplayName: Stellar Ammo Arrow
+	TestSwingProj.DisplayName: Test Swing Proj
+	EruptionBlast.DisplayName: Eruption Blast
+	CircularStarProj.DisplayName: Circular Star Proj
+	StellarBoulder.DisplayName: Stellar Boulder
+	StellarMeteorWarning.DisplayName: Stellar Meteor Warning
+	StellarPillarHook.DisplayName: Stellar Pillar Hook
+	StarRodStar.DisplayName: Star Rod Star
+	StellarDestroyerStar.DisplayName: Stellar Destroyer Star
+	StellarDestroyerWarnBeam.DisplayName: Stellar Destroyer Warn Beam
+	SmartRamStar.DisplayName: Smart Ram Star
+	SmartShootStar.DisplayName: Smart Shoot Star
+	SmartStarShot.DisplayName: Smart Star Shot
+	TestSlashProjectile.DisplayName: Test Slash Projectile
+	RiftLineProjectile.DisplayName: Rift Line Projectile
+	LightOrbImpact.DisplayName: Light Orb Impact
+	LightOrbProjectile.DisplayName: Light Orb Projectile
+	StellarLightBulletProjectile.DisplayName: Stellar Light Bullet Projectile
+	StellarSharpBulletProjectile.DisplayName: Stellar Sharp Bullet Projectile
+}
+
+Buffs: {
+	HiddenEnergyMarkDebuff: {
+		DisplayName: Hidden Erosion
+		Description: Takes +20% melee or summon damage; melee/summon hits spawn Hidden Energy Fragments
+	}
+
+	StarDefenseDebuff: {
+		DisplayName: Star Armor Break
+		Description: Defense halved, slight life loss per second
+	}
+
+	StarHotDefenseDebuff: {
+		DisplayName: Blazing Star Armor Break
+		Description: Defense halved, heavy life loss per second
+	}
+
+	StarGatherCooldown: {
+		DisplayName: Star Gather Cooldown
+		Description: The Star Gatherer has already been used today
+	}
+
+	BlackHole: {
+		DisplayName: Black Hole Devour
+		Description: Defense set to zero, massive life loss per second
+	}
+
+	StellarCorePetBuff: {
+		DisplayName: Little Stellar Core
+		Description: A tiny stellar core follows you around
+	}
+
+	DominationSummonBuff: {
+		DisplayName: Domination Summon
+		Description: The Domination Crystal is turning the star armor's two stars into minions
+	}
+
+	TrueUniverseBuff: {
+		DisplayName: Quasar Burst
+		Description: All attacks switched to quasar mode
+	}
+
+	TrueUniverseCooldownBuff: {
+		DisplayName: Universe Force Cooling Down
+		Description: Cannot activate Quasar Burst yet
+	}
+
+	ParryCooldownBuff: {
+		DisplayName: Parry Cooldown
+		Description: Cannot use parry
+	}
+
+	RecallReadyBuff: {
+		DisplayName: Recording Path
+		Description: Recording movement path, auto-rewind on expiry
+	}
+
+	QuasarDebuff: {
+		DisplayName: Quasar Radiation
+		Description: Defense set to zero, massive damage over time
+	}
+
+	TrueUniverseReadyBuff: {
+		DisplayName: Universe Force Ready
+		Description: Quasar Burst is ready
+	}
+
+	MutantEyePetBuff: {
+		DisplayName: Mutant Eye Pet Buff
+		Description: A tiny Mutant Eye follows you around
+	}
+
+	StarInvasionBuff: {
+		DisplayName: Star Invasion
+		Description: +10% damage, constantly drains life
+	}
+}
+
+GuideChat: {
+	Chat1: The Star Gatherer can be used once per day to collect Fallen Stars.
+	Chat2: Fallen Stars contain immense power. I know recipes for many powerful star equipment.
+	Chat3: After defeating the Moon Lord, some forces seem to be unleashed...
+	Chat4: New ore has appeared underground, it seems related to Fallen Stars.
+	Chat5: Whatever you do, don't let those star powers return to the sky!
+	Chat6: Have you heard of the Star Rusher? It's incredibly fast. The fast version of the Star Core could help.
+	Chat7: Have you met the Stellar Being? It's a powerful monster.
+	Chat8: There's a Mutant Eye out there. Defeating it might unlock new abilities...
+	Chat9: The Stellar Core hasn't fully perished. Try summoning it during the day.
+}
+
+Configs: {
+	StarGodSwordConfig: {
+		DisplayName: Star Mod Configuration
+
+		EnableSuperCrit: {
+			Label: Enable Super Critical Effect
+			Tooltip: When disabled, the super critical effect will be completely deactivated (this mod only).
+		}
+
+		SuperCritOnModWeapons: {
+			Label: Apply to This Mod's Weapons
+			Tooltip: Weapons from this mod still trigger super crits
+		}
+
+		SuperCritOnVanillaWeapons: {
+			Label: Apply to Vanilla Weapons
+			Tooltip: Vanilla Terraria weapons still trigger super crits
+		}
+
+		SuperCritOnAllWeapons: {
+			Label: Apply to All Weapons
+			Tooltip: Includes other mods' weapons; off by default
+		}
+
+		EnableLegendaryRevive: {
+			Label: Enable Legendary Star Revive
+			Tooltip: When disabled, the Legendary Star set no longer revives you at full health, and the set bonus text will hide the revive line.
+		}
+
+		VanillaHPMultiplier: {
+			Label: Vanilla H P Multiplier
+			Tooltip: ""
+		}
+
+		VanillaDamageMultiplier: {
+			Label: Vanilla Damage Multiplier
+			Tooltip: ""
+		}
+
+		NormalHPMultiplier: {
+			Label: Normal H P Multiplier
+			Tooltip: ""
+		}
+
+		BossHPMultiplier: {
+			Label: Boss H P Multiplier
+			Tooltip: ""
+		}
+
+		NormalDamageMultiplier: {
+			Label: Normal Damage Multiplier
+			Tooltip: Only affects vanilla non-Boss enemies (1~5)
+		}
+
+		BossDamageMultiplier: {
+			Label: Boss Damage Multiplier
+			Tooltip: Only affects vanilla Boss enemies (1~5)
+		}
+
+		EnableDamageTextMerge: {
+			Label: Modify Damage Text Limit
+			Tooltip: Limits the number of damage numbers shown at once to prevent hitting the cap
+		}
+
+		MaxDamageText: {
+			Label: Damage Text Limit
+			Tooltip: Maximum damage numbers shown at once (1~100)
+		}
+
+		NormalHPCoarse: {
+			Label: Normal H P Coarse
+			Tooltip: Coarse multiplier (1~20), multiplied by the fine value = final multiplier
+		}
+
+		NormalHPFine: {
+			Label: Normal H P Fine
+			Tooltip: Fine multiplier (1~10, step 0.1), multiplied by the coarse value = final multiplier
+		}
+
+		BossHPCoarse: {
+			Label: Boss H P Coarse
+			Tooltip: Coarse multiplier (1~20), multiplied by the fine value = final multiplier
+		}
+
+		BossHPFine: {
+			Label: Boss H P Fine
+			Tooltip: Fine multiplier (1~10, step 0.1), multiplied by the coarse value = final multiplier
+		}
+
+		AutoAimKey: {
+			Label: Auto Aim Key
+			Tooltip: Press to toggle auto-aim
+		}
+
+		AutoAimLeadBase: {
+			Label: Lead Base Frames
+			Tooltip: Base prediction lead (frames), 0~20
+		}
+
+		AutoAimLeadPerDistance: {
+			Label: Lead Per Distance
+			Tooltip: Extra lead frames per pixel distance, 0~0.05
+		}
+	}
+
+	StarGodSwordClientConfig: {
+		DisplayName: Star Mod Client Configuration
+
+		AutoAimKey: {
+			Label: Auto Aim Key
+			Tooltip: Press to toggle auto-aim
+		}
+
+		AutoAimLeadBase: {
+			Label: Lead Base Frames
+			Tooltip: Base prediction lead (frames), 0~20
+		}
+
+		AutoAimLeadPerDistance: {
+			Label: Lead Per Distance
+			Tooltip: Extra lead frames per pixel distance, 0~0.05
+		}
+
+		EnableDamageTextMerge: {
+			Label: Modify Damage Text Limit
+			Tooltip: Limits the number of damage numbers shown at once to prevent hitting the cap
+		}
+
+		MaxDamageText: {
+			Label: Damage Text Limit
+			Tooltip: Maximum damage numbers shown at once (1~100)
+		}
+	}
+
+	VanillaDifficultyConfig: {
+		DisplayName: Vanilla Difficulty Config
+
+		VanillaHPMultiplier: {
+			Label: Vanilla H P Multiplier
+			Tooltip: ""
+		}
+
+		VanillaDamageMultiplier: {
+			Label: Vanilla Damage Multiplier
+			Tooltip: ""
+		}
+	}
+}
+
+Tiles: {
+	FallenStarOre.MapEntry: Fallen Star Ore
+	FallenStarBarTile.MapEntry: Fallen Star Bar Block
+	StellarRelicTile.MapEntry: Stellar Core Relic Block
+	StellarTrophyTile.MapEntry: Stellar Core Trophy Block
+	ArenaBarrier.MapEntry: Arena Barrier
+	MutantEyeTrophyTile.MapEntry: Mutant Eye Trophy Block
+	StarReconstructorTile.MapEntry: Star Reconstructor Tile
+	StellarBoulderTile.MapEntry: Stellar Boulder
+}
+
+NPCs: {
+	StellarCore: {
+		DisplayName: Shattered Stellar Core
+		Bestiary:
+			'''
+			Forged from the gathered power of stars
+			Where will its power go after it is defeated?
+			'''
+
+		BossChecklistIntegration: {
+			EntryName: "{$Mods.TheStarGodSword.NPCs.StellarCore.DisplayName}"
+			SpawnInfo: Spawn conditions unknown
+		}
+	}
+
+	StellarWormBody.DisplayName: Stellar Core Body?
+	StellarWormHead.DisplayName: Old Stellar Core
+	StellarWormTail.DisplayName: Stellar Core Tail?
+	StarMinion.DisplayName: Star Follower
+
+	StellarPillar: {
+		DisplayName: Stellar Pillar
+		Bestiary: A monster forged from the power of stars, resembling the Vortex Pillar
+	}
+
+	StellarSlime.DisplayName: Stellar Slime
+	StellarPillarCharger.DisplayName: Stellar Pillar Charger
+	StellarPillarGunner.DisplayName: Stellar Pillar Gunner
+	StellarPillarWarden.DisplayName: Stellar Pillar Warden
+
+	StellarBeing: {
+		DisplayName: Stellar Being
+		Bestiary:
+			'''
+			A creature controlled by the power of the Stellar Core
+			It has completely lost its sense of self
+			'''
+
+		BossChecklistIntegration: {
+			EntryName: "{$Mods.TheStarGodSword.NPCs.StellarBeing.DisplayName}"
+			SpawnInfo: Spawn conditions unknown
+		}
+	}
+
+	StellarBeingMinion.DisplayName: Stellar Being Follower
+
+	StarRusher: {
+		DisplayName: Star Rusher
+
+		BossChecklistIntegration: {
+			EntryName: "{$Mods.TheStarGodSword.NPCs.StarRusher.DisplayName}"
+			SpawnInfo: Spawn conditions unknown
+		}
+	}
+
+	StellarWormPhase1.DisplayName: Stellar Core
+	StellarWormGodBody.DisplayName: Stellar Core · Ultimate Worm Body
+
+	StellarWormGodHead: {
+		DisplayName: Stellar Core · Ultimate Worm
+		Bestiary:
+			'''
+			What the Stellar Core was supposed to be
+			The previous Stellar Core was weakened for unknown reasons
+			But wasn't the Stellar Core dead?
+			What is this?
+			'''
+	}
+
+	StellarWormGodTail.DisplayName: Stellar Core · Ultimate Worm Tail
+
+	MutantEye: {
+		DisplayName: Mutant Eye
+		Bestiary:
+			'''
+			An eyeball monster revived by the power of stars
+			Extremely powerful, and can fire lasers
+			'''
+
+		BossChecklistIntegration: {
+			EntryName: "{$Mods.TheStarGodSword.NPCs.MutantEye.DisplayName}"
+			SpawnInfo: Spawn conditions unknown
+		}
+	}
+
+	StellarEyeMinion.DisplayName: Stellar Eye
+
+	HiddenEnergy: {
+		DisplayName: Hidden Energy
+		Bestiary:
+			'''
+			A nearly invisible mass of energy
+			It can only be located by the golden particles constantly surging around it
+			'''
+	}
+
+	HiddenEnergySegment.DisplayName: Hidden Energy
+
+	StellarDestroyerHead: {
+		DisplayName: Stellar Seeker
+		Bestiary:
+			'''
+			A mechanical worm assembled from countless stellar limbs
+			Its massive body shrugs off almost every kind of damage
+			Only its head and tail are truly exposed
+			'''
+	}
+
+	StellarDestroyerBody.DisplayName: Stellar Seeker Body
+	StellarDestroyerTail.DisplayName: Stellar Seeker Tail
+	StellarDestroyerRingHead.DisplayName: Stellar Seeker Ring Worm
+	StellarDestroyerRingSegment.DisplayName: Stellar Seeker Ring Segment
+}
+
+Misc: {
+	StellarCoreFinalAttack: The Stellar Core's nucleus trembles violently, gathering its final energy!
+	StellarCoreLostTarget: The Stellar Core has lost its target...
+	StellarCoreDestroyed: The Stellar Core has been destroyed!
+	StellarPowerSpreads: The power of the stars spreads across the land. Something has been born.
+	StellarCoreLeftBattle: The Stellar Core has left the battlefield...
+	StellarWormTheftKnown: The Guide's theft of star equipment recipes has been known to the stars
+	StellarWormWillDescends: The aggregate of the stars descends!
+	StarGathererUsedToday: You have already gathered starlight today. Come back tomorrow!
+	StarGathererCollected: You collected {0} Fallen Stars! You can use it again tomorrow.
+	StarCallerNightOnly: Can only be used at night!
+	StarCallerAlreadyExists: A Stellar Core already exists!
+	FallenStarOreAlreadyGenerated: Fallen Star Ore has already been generated.
+	FallenStarOreGenerated: The stars that melted into the earth gather once more! Fallen Star Ore has been generated.
+	StellarPillarSpawned: The power of the stars has coalesced into a Stellar Pillar on the coast!
+	StellarPillarLanded: The Stellar Pillar descends from the heavens and lands upon the earth!
+	StellarPillarSummoned: A Stellar Pillar descends from the heavens!
+	StellarPillarAlreadyExists: A Stellar Pillar already exists!
+	StellarPillarWaveSpawned: The Stellar Pillar summons its stellar guardians!
+	StellarPillarDestroyed: The Stellar Pillar has been destroyed!
+	StellarPillarLeashed: The Stellar Pillar has left!
+	StellarPillarShieldDown: The Stellar Pillar's shield has shattered!
+	StellarPillarShieldRegen: The Stellar Pillar's shield has reformed...
+	StellarPillarShieldProgress: Shield {0}/{1}
+	StellarPillarMeteorRain: The Stellar Pillar calls down a meteor shower!
+	StellarBeingLostTarget: The Stellar Being has left the battlefield...
+	StellarBeingDestroyed: The Stellar Being has been defeated!
+	StellarBeingAlreadyExists: The Stellar Being already exists!
+	StellarBeingFinal: The Stellar Being unleashes its final power!!
+	StarRusherApproaches: A Star Predator dives from the starry sky!
+	StarRusherLeftBattle: The Star Predator has left the battlefield...
+	StarRusherDestroyed: The Star Predator has been slain!
+	StarRusherAlreadyExists: The Star Predator already exists!
+	StellarWormGodLeftBattle: It seems like something has left…
+	MutantEyeAlreadyExists: The Mutant Eye already exists!
+	HiddenEnergyUndergroundOnly: The Resonance Star can only be used underground or in the caverns!
+	HiddenEnergyAlreadyExists: The Hidden Energy already exists!
+	HiddenEnergyLeftBattle: The Hidden Energy has left the battlefield...
+	StellarDestroyerAwakened: The Stellar Seeker bursts out of the ground!
+	StellarDestroyerAlreadyExists: The Stellar Seeker already exists!
+	StellarDestroyerLeftBattle: The Stellar Seeker burrowed back underground...
+	AutoAimOn: Auto Aim: ON
+	AutoAimOff: Auto Aim: OFF
+}
+
+ArmorSet: {
+	StarTravel:
+		'''
+		+6% all damage
+		[c/FFD700:Summons stars to attack enemies on hit]
+		'''
+	FollowingTheStars:
+		'''
+		+8% all damage
+		[c/FFD700:Automatically summons stars to attack nearby enemies]
+		'''
+	StarHood:
+		'''
+		+11% all damage
+		[c/FFD700:Automatically summons stars to attack nearby enemies]
+		'''
+	StarArmor:
+		'''
+		+23% all damage
+		[c/FFD700:Summons stars to attack enemies on hit]
+		[c/FFD700:Automatically summons stars to attack nearby enemies]
+		'''
+	StarShining:
+		'''
+		+10% all damage
+		[c/FFD700:Summons stars to attack enemies on hit]
+		[c/FFD700:Automatically summons stars to attack nearby enemies]
+		'''
+	TrueStar:
+		'''
+		+30% all damage
+		[c/FFD700:Summons stars to attack enemies on hit]
+		[c/FFD700:Automatically summons stars to attack nearby enemies]
+		'''
+	LegendaryStar:
+		'''
+		+40% all damage, revive on death with Star Invasion
+		[c/FFD700:Summons stars to attack enemies on hit]
+		[c/FFD700:Automatically summons stars to attack nearby enemies]
+		'''
+	LegendaryStarNoRevive:
+		'''
+		+40% all damage
+		[c/FFD700:Summons stars to attack enemies on hit]
+		[c/FFD700:Automatically summons stars to attack nearby enemies]
+		'''
+	MagicEnergyCrystalAuto: Magic conversion: magic damage becomes {0}% of the original, +{1}% magic crit chance
+	MagicEnergyCrystalCoop: Magic conversion: -{0}% mana cost, +{1} max mana
+	BloodCrystalLife: +{0} maximum life
+	PrecisionCrystalRanged: +{0}% ranged damage
+	PrecisionCrystalCrit: +{0}% ranged critical strike chance
+	DominationCrystalRam: Domination: auto stars become Smart Ramming Stars
+	DominationCrystalShoot: Domination: co-op stars become Smart Shooting Stars
+	DominationCrystalMinionSlots: +{0} minion slots
+	DominationCrystalSummonDamage: +{0}% summon damage
+}
+
+DamageClasses.MeleeSummonHybrid.DisplayName: Melee/Summon Damage

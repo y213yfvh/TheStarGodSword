@@ -1,0 +1,34 @@
+# ---- 编译产物：每次构建都会变，tModLoader/roslyn 会自动重建 ----
+bin/
+obj/
+*.tmod
+
+# ---- IDE / 系统 ----
+.vs/
+.idea/
+*.user
+*.suo
+*.DotSettings.user
+Thumbs.db
+desktop.ini
+
+# ---- Python 出图工具的生成物（可由脚本重建，勿入库）----
+__pycache__/
+*.pyc
+_SpriteTools/previews/
+_SpriteTools/output/
+
+# ---- 原版参考图：只作临时比对，不入库 ----
+_SpriteTools/examples/
+
+# ---- 与编译/打包无关的开发资料：新仓库不入库 ----
+_SpriteTools/
+*.md
+属性表.txt
+
+# ---- 旧仓库历史的本地备份（不在新仓库里，也不要提交）----
+.git.old_backup_20261217/
+
+# ---- 临时 ----
+*.log
+*.tmp

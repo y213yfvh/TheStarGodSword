@@ -1,0 +1,4 @@
+displayName = 星星装备
+author = heiheihei
+version = 1.90
+buildIgnore = _SpriteTools/*, *.md, 属性表.txt

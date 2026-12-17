@@ -1,0 +1,29 @@
+Mods: {
+  TheStarGodSword: {
+    Items: {
+      StarCore: {
+        DisplayName: 星星核心
+        Tooltip: '''增加20%移动速度
+        增加5防御力
+        增加10%近战伤害
+        手持星剑时某些属性提升'''
+      }
+      BeginStarSword:{
+        DisplayName: 初始星剑
+        Tooltip: 最早的星剑，各种属性都是最低的.
+      }
+      OldStarSword:{
+        DisplayName: 旧星剑
+        Tooltip: 配方古老的星剑，属性一般.
+      }
+      StarCorePro:{
+        DisplayName: 星星核心2.0
+        Tooltip: '''增加20%移动速度
+        增加10防御力
+        增加15%近战伤害
+        增加8%暴击率
+        手持星剑时某些属性提升'''
+      }
+    }
+  }
+}

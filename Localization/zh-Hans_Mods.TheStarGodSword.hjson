@@ -1,0 +1,1638 @@
+Items: {
+	BeginStarSword: {
+		DisplayName: 初始星剑
+		Tooltip: 作为最初级的剑，各种属性都是最低的.
+	}
+
+	OldStarSword: {
+		DisplayName: 旧星剑
+		Tooltip: 配方古老的星剑，属性一般.
+	}
+
+	StarRod: {
+		DisplayName: 星星棒
+		Tooltip: 在光标上方1200像素处召唤一颗坠落的星星
+	}
+
+	StarLauncher: {
+		DisplayName: 星星发射器
+		Tooltip: 直接朝光标方向发射星星射弹
+	}
+
+	MultiStarLauncher: {
+		DisplayName: 多重星星发射器
+		Tooltip: 一次发射3发星星射弹，相邻星星间隔15度
+	}
+
+	SmartStarRod: {
+		DisplayName: 智能星星棒
+		Tooltip: 从光标上方降下智能星星，飞行300像素后自动偏折追踪敌人
+	}
+
+	SmartMultiStarLauncher: {
+		DisplayName: 智能多重星星发射器
+		Tooltip: 直接发射3发智能星星，相邻星星间隔15度
+	}
+
+	MagicEnergyCrystal: {
+		DisplayName: 魔能水晶
+		Tooltip:
+			'''
+			星星套装效果会被转化为魔法加成
+			自动召唤星星 → 魔法伤害变为原来的更高百分比并增加魔法暴击率
+			协同星星攻击 → 减少魔力消耗并增加蓝量上限
+			加成随星星套装等级提高
+			防御减少全身三件护甲防御之和的30%（向下取整）
+			除魔法外全伤害降低50%
+			'''
+	}
+
+	BloodCrystal: {
+		DisplayName: 血肉水晶
+		Tooltip:
+			'''
+			防御力增加全身三件护甲防御之和的8%（向上取整）
+			装备星星套装时，增加一定量生命上限
+			装备星星套装时，自动星星攻击间隔变为40帧
+			装备星星套装时，协同星星攻击伤害提高20%
+			除近战外全伤害降低50%
+			'''
+	}
+
+	PrecisionCrystal: {
+		DisplayName: 精准水晶
+		Tooltip:
+			'''
+			防御减少全身三件护甲防御之和的10%（向下取整）
+			星星套装的全增伤变为2倍远程增伤
+			并获得与套装全增伤等量的远程暴击率
+			除远程外全伤害降低50%
+			'''
+	}
+
+	InitialCrystal: {
+		DisplayName: 初始水晶
+		Tooltip:
+			'''
+			只穿原版护甲（不含任何模组护甲）时生效
+			全部伤害×1.25
+			暴击率+8%
+			攻速+8%
+			'''
+	}
+
+	DominationCrystal: {
+		DisplayName: 统御水晶
+		Tooltip:
+			'''
+			防御减少全身三件护甲防御之和的45%（向下取整）
+			装备星星套装时：自动星星与协同星星转化为不占仆从栏的智能召唤物
+			装备星星套装时：根据护甲阶段增加仆从栏与召唤伤害
+			除召唤伤害外全伤害降低80%
+			鞭子范围+30%
+			'''
+	}
+
+	StellarCrystalPedestal: {
+		DisplayName: 星星水晶槽
+		Tooltip: 使用后永久解锁一个专属的星星水晶槽（每个角色一次）
+		Unlocked: 星星水晶槽已解锁！
+		AlreadyUnlocked: （该角色已解锁星星水晶槽）
+	}
+
+	StarCore: {
+		DisplayName: 星星核心
+		Tooltip:
+			'''
+			增加10%移动速度
+			增加5防御力
+			增加8%伤害
+			手持某些星星武器时某些属性提升
+			'''
+	}
+
+	StarCorePro: {
+		DisplayName: 星星核心2.0
+		Tooltip:
+			'''
+			增加10%移动速度
+			增加5防御力
+			增加10%伤害
+			增加5%暴击率
+			手持某些星星武器时某些属性提升
+			'''
+	}
+
+	StarTravel: {
+		DisplayName: 星星甲
+		Tooltip:
+			'''
+			增加4%伤害
+			增加4%暴击率
+			'''
+	}
+
+	StarTravelHelmet: {
+		DisplayName: 星星头盔
+		Tooltip:
+			'''
+			增加5%暴击率
+			小幅增加生命回复速度
+			'''
+	}
+
+	StarTravelLeggings: {
+		DisplayName: 星星护腿
+		Tooltip: 增加10%移动速度
+	}
+
+	FireStarSword: {
+		DisplayName: 火星剑
+		Tooltip: 哪个火星，是行星还是？
+	}
+
+	BeginStarGun: {
+		DisplayName: 初始星枪
+		Tooltip:
+			'''
+			33%不消耗弹药
+			作为最初级的枪，各种属性都是最低的.
+			'''
+	}
+
+	OriginalStarSword: {
+		DisplayName: 原始星剑
+		Tooltip: 越古越强，退化论
+	}
+
+	Origin: {
+		DisplayName: 起始
+		Tooltip:
+			'''
+			星星的力量散落到了各地
+			进入了一些生物的体内
+			一切又开始了...
+			'''
+	}
+
+	StarMiniGun: {
+		DisplayName: 星星机枪
+		Tooltip:
+			'''
+			67%不消耗弹药
+			无视25防御
+			射速惊人
+			'''
+	}
+
+	StarMiniGunEnd: {
+		DisplayName: 终极星星机枪
+		Tooltip:
+			'''
+			67%不消耗弹药
+			无视55防御
+			1260铂金锭
+			10800黑曜石
+			1740星星
+			几乎要将地图上的基础资源榨干
+			换取的是远超阶段的数值
+			真的有人能不靠辅助模组或者作弊来获取这个吗
+			'''
+	}
+
+	FollowInTheStar: {
+		DisplayName: 循星
+		Tooltip: 追随着星星的脚步...
+	}
+
+	SuperStarCore: {
+		DisplayName: 超级星星核心
+		Tooltip:
+			'''
+			增加20%移动速度
+			增加8防御力
+			增加10%伤害
+			增加5%暴击率
+			手持某些星星武器时某些属性提升
+			具有泰拉靴的全部效果
+			同时移动速度上限更高
+			免疫摔落
+			'''
+	}
+
+	FollowingTheStars: {
+		DisplayName: 循星
+		Tooltip:
+			'''
+			增加8%伤害
+			增加5%暴击率
+			Find me in the great unknown,I...
+			'''
+	}
+
+	StarCorePP: {
+		DisplayName: 星星核心3
+		Tooltip:
+			'''
+			增加20%移动速度
+			增加12防御力
+			增加10%伤害
+			增加10%暴击率
+			手持某些星星武器时某些属性提升
+			具有泰拉靴的全部效果
+			同时移动速度上限更高
+			'''
+	}
+
+	StarCorePPGOD: {
+		DisplayName: 星星核心3·超级模式
+		Tooltip:
+			'''
+			具有星星核心3的全部效果
+			再增加20防御力
+			增加500生命上限
+			提高10生命再生
+			'''
+	}
+
+	StarMiniGunEndless: {
+		DisplayName: 星星机枪·无限
+		Tooltip: 我是没有极限的！
+	}
+
+	StandardStarSword: {
+		DisplayName: 标准星剑
+		Tooltip: 按照标准设计的星剑，各项数值都比较标准
+	}
+
+	StarMiniGun2: {
+		DisplayName: 星星机枪二代
+		Tooltip:
+			'''
+			67%不消耗弹药
+			无视30防御
+			射速更快（吗？）
+			'''
+	}
+
+	StarMiniGunTranscend: {
+		DisplayName: 星星机枪·突破
+		Tooltip:
+			'''
+			67%不消耗弹药
+			无视60防御
+			怎么还要四柱碎片啊？
+			'''
+	}
+
+	StarWing: {
+		DisplayName: 星星翅膀
+		Tooltip:
+			'''
+			性能超过同时期翅膀，但是代价...
+			桑百颗够吗？
+			'''
+	}
+
+	StarHandgun: {
+		DisplayName: 星星手枪
+		Tooltip: 太费手了
+	}
+
+	StarHood: {
+		DisplayName: 星星兜帽
+		Tooltip:
+			'''
+			增加10%暴击率
+			小幅增加生命回复速度
+			'''
+	}
+
+	TrueOriginalStarSword: {
+		DisplayName: 真原始星剑
+		Tooltip: 其实之前的是假的...
+	}
+
+	StarShining: {
+		DisplayName: 星耀
+		Tooltip:
+			'''
+			增加15%移动速度
+			增加5%伤害
+			'''
+	}
+
+	StarMiniGun3: {
+		DisplayName: 星星机枪三代
+		Tooltip:
+			'''
+			67%不消耗弹药
+			无视30防御
+			射弹在首次命中前追踪敌人
+			叶绿的力量
+			'''
+	}
+
+	BrightStarSword: {
+		DisplayName: 耀星剑
+		Tooltip:
+			'''
+			近战命中时额外产生3枚射弹
+			近战命中的数值还是挺高的，不过还是难命中
+			'''
+	}
+
+	StarArmor: {
+		DisplayName: 星星铠甲
+		Tooltip:
+			'''
+			伤害提升12%
+			暴击率提升8%
+			'''
+	}
+
+	StarCorePPP: {
+		DisplayName: 星星核心4
+		Tooltip:
+			'''
+			增加20%移动速度
+			增加12防御力
+			增加10%伤害
+			增加10%暴击率
+			无视5防御
+			手持某些星星武器时某些属性提升
+			具有星星核心3的全部效果
+			具有神话护身符、十字项链的全部效果
+			'''
+	}
+
+	StarCorePPPGOD: {
+		DisplayName: 星星核心4·超级模式
+		Tooltip:
+			'''
+			具有星星核心4的全部效果
+			生命上限提升700点
+			防御额外提升20点
+			每秒生命恢复提升10点
+			'''
+	}
+
+	StarWingPro: {
+		DisplayName: 星星翅膀升级版
+		Tooltip: 可以进行特殊的平飞
+	}
+
+	FusionStarSword: {
+		DisplayName: 融合星剑
+		Tooltip: 强大至极，极其恐怖
+	}
+
+	StarMiniGun4: {
+		DisplayName: 星星机枪四代
+		Tooltip:
+			'''
+			无视40防御
+			暴击率终于更高了
+			'''
+	}
+
+	StarHandgun2: {
+		DisplayName: 星星手枪二代
+		Tooltip: 还是费手，不过起码有追踪了
+	}
+
+	StarGatherer: {
+		DisplayName: 星星收集器
+		Tooltip: 注意白天使用星星会消失，而且也会进入一天的冷却。
+	}
+
+	FallenStarOreItem: {
+		DisplayName: 坠星矿
+		Tooltip:
+			'''
+			白天消散的坠星融入大地
+			在月亮领主死后重新汇聚
+			和岩石混合，形成坠星矿
+			'''
+	}
+
+	FallenStarBar: {
+		DisplayName: 坠星锭
+		Tooltip:
+			'''
+			毋庸置疑的超级材料
+			你能感受到其中星星力量回归星空的渴望
+			但是你感觉它们的回归会带来什么灾难
+			'''
+	}
+
+	TrueStarArmor: {
+		DisplayName: 真星星护甲
+		Tooltip:
+			'''
+			增加15%伤害
+			增加10%暴击率
+			'''
+	}
+
+	TrueStarHood: {
+		DisplayName: 真星星兜帽
+		Tooltip:
+			'''
+			增加10%暴击率
+			大幅提高生命回复速度
+			'''
+	}
+
+	TrueStarLeggings: {
+		DisplayName: 真星星护腿
+		Tooltip:
+			'''
+			增加20%移动速度
+			增加10%伤害
+			'''
+	}
+
+	StarMiniGun5: {
+		DisplayName: 星星机枪五代
+		Tooltip:
+			'''
+			无视60防御
+			射出的子弹变多了
+			'''
+	}
+
+	StarMiniGun5Furious: {
+		DisplayName: 星星机枪五代·狂暴
+		Tooltip:
+			'''
+			无视60防御
+			攻速更快，但是完全没有追踪了
+			'''
+	}
+
+	UniverseStarSword: {
+		DisplayName: 宇宙星剑
+		Tooltip:
+			'''
+			日耀碎片、夜明锭、坠星锭
+			日月星辰的力量
+			近战命中敌人产生黑洞
+			并使敌人受到减益，防御归零，每秒受到巨额伤害
+			'''
+	}
+
+	StarCaller: {
+		DisplayName: 星星飞天装置
+		Tooltip:
+			'''
+			让星星回去的装置
+			但是好像有什么不祥的预感
+			'''
+	}
+
+	StarBeingCaller: {
+		DisplayName: 星星人召唤物
+		Tooltip:
+			'''
+			星星聚合体死亡后
+			残余的力量散落到了世界各处
+			导致一些生命发生了变异
+			'''
+	}
+
+	StarRusherCaller: {
+		DisplayName: 星辉冲刺者召唤物
+		Tooltip:
+			'''
+			召唤星辉冲刺者
+			一个速度极快的怪物
+			战斗中推荐使用可以大幅增加速度的饰品
+			鱼？
+			非也。
+			'''
+	}
+
+	StellarDestroyerCaller: {
+		DisplayName: 星星诱饵
+		Tooltip:
+			'''
+			召唤星辉探查者
+			月后的机械蠕虫，庞大的躯体几乎不惧伤害
+			真正暴露在外的只有它的头颅与尾端
+			'''
+	}
+
+	MutantEyeCaller: {
+		DisplayName: 变异魔眼
+		Tooltip:
+			'''
+			召唤异变魔眼
+			不知道由于什么原因复活的眼球怪物
+			'''
+	}
+
+	ResonanceStar: {
+		DisplayName: 共鸣星星
+		Tooltip:
+			'''
+			在地下或洞穴深处使用
+			召唤隐藏能量
+			'''
+	}
+
+	StellarPillarCaller: {
+		DisplayName: 星辉柱召唤物
+		Tooltip:
+			'''
+			召唤星辉柱
+			它会召唤三个精英守卫
+			'''
+	}
+
+	StellarFragment: {
+		DisplayName: 耀星碎片
+		Tooltip: 其中含有浓厚的星星力量
+	}
+
+	StellarBoulderItem: {
+		DisplayName: 星辉巨石
+		Tooltip: 可放置的星辉巨石
+	}
+
+	StellarCorePet: {
+		DisplayName: 星星聚合体宠物
+		Tooltip: 看起来像个蛋
+	}
+
+	StellarBurst: {
+		DisplayName: 星爆
+		Tooltip: 发射的星星命中敌人爆裂，产生数个残片
+	}
+
+	StellarParry: {
+		DisplayName: 星辉守卫者
+		Tooltip: 右键格挡0.5秒，格挡成功减3秒冷却并释放冲击波
+	}
+
+	StellarBurstParry: {
+		DisplayName: 组合·星爆
+		Tooltip:
+			'''
+			左键：挥出星爆弹幕，星星命中后爆裂
+			右键：格挡0.5秒，格挡成功后释放星爆冲击波并减少冷却
+			'''
+	}
+
+	StellarDagger: {
+		DisplayName: 投掷星星
+		Tooltip: 投掷星星，星星具有一定的追踪能力，命中敌人爆出大量星星
+	}
+
+	StellarBow: {
+		DisplayName: 耀星弓
+		Tooltip:
+			'''
+			一次射出5根箭
+			中间的箭是星星箭，命中敌人爆出大量星星
+			'''
+	}
+
+	StellarCannon: {
+		DisplayName: 耀星加农
+		Tooltip:
+			'''
+			发射追踪宇宙星星攻击敌人
+			命中敌人产生爆炸，对范围内的敌人造成 50% 伤害，并分裂出小宇宙星星
+			小宇宙星星追踪敌人，命中后爆出数个残片
+			'''
+	}
+
+	FireballCannon: {
+		DisplayName: 火球炮
+		Tooltip:
+			'''
+			发射追踪火球攻击敌人
+			命中后原地生成火球灼烧敌人
+			'''
+	}
+
+	StellarMask: {
+		DisplayName: 星星聚合体面具
+		Tooltip: 神秘的黄色脸
+	}
+
+	StellarRelic: {
+		DisplayName: 星星聚合体圣物
+		Tooltip: ""
+	}
+
+	StellarTreasureBag: {
+		DisplayName: 星星聚合体宝藏袋
+		Tooltip: ""
+	}
+
+	StellarTrophy: {
+		DisplayName: 星星聚合体纪念章
+		Tooltip: ""
+	}
+
+	GodCannon: {
+		DisplayName: 神之炮
+		Tooltip: 神之炮
+	}
+
+	BlackHoleCannon: {
+		DisplayName: 黑洞炮
+		Tooltip:
+			'''
+			蓄力发射黑洞
+			满蓄要很久，但是伤害极高
+			'''
+	}
+
+	StellarChaosCodex: {
+		DisplayName: 星辉混沌法典
+		Tooltip:
+			'''
+			随机释放八种星辰攻击之一
+			虽然伤害不够高，但是可以给敌人挂减益
+			难绷的是，发射的所有射弹都不造成魔法伤害
+			'''
+	}
+
+	TrueUniverseStarSword: {
+		DisplayName: 真宇宙星剑
+		Tooltip:
+			'''
+			命中敌人产生黑洞
+			右键开启类星体爆发5秒，冷却20秒
+			爆发期间攻击全部变为类星体模式
+			每次近战命中敌人减少2秒冷却
+			宇宙之力
+			'''
+	}
+
+	StarMiniGunOmega: {
+		DisplayName: 星星机枪·欧米茄
+		Tooltip:
+			'''
+			神秘名字...
+			更加强大的机枪
+			'''
+	}
+
+	StarHandgun15: {
+		DisplayName: 星星手枪一点五代
+		Tooltip: 在一代和二代之间的形态
+	}
+
+	StarHandgun3: {
+		DisplayName: 星星手枪三代
+		Tooltip: 依旧费手
+	}
+
+	StarHandgun4: {
+		DisplayName: 星星手枪四代
+		Tooltip:
+			'''
+			仍然费手
+			为什么弹药不是星星
+			'''
+	}
+
+	SupernovaCannon: {
+		DisplayName: 终极星星炮
+		Tooltip:
+			'''
+			一次发射三颗星星
+			桑百颗够吗？
+			'''
+	}
+
+	InvisibleEnergyLauncher: {
+		DisplayName: 隐形能量发射器
+		Tooltip:
+			'''
+			以星星为弹药
+			发射会追踪敌人的隐形能量射弹
+			可穿透3个敌人，每次命中伤害递减
+			这真的不是魔法武器吗
+			'''
+	}
+
+	BulletRain: {
+		DisplayName: 弹雨
+		Tooltip:
+			'''
+			无视40防御
+			子弹从天而降
+			'''
+	}
+
+	HiddenEnergyWhip: {
+		DisplayName: 无形能量鞭
+		Tooltip:
+			'''
+			无视25防御
+			命中敌人施加BUFF
+			使敌人受到的近战伤害和召唤伤害提高
+			且敌人受近战/召唤射弹伤害时产生额外追踪射弹
+			"这到底是近战还是远程？"
+			'''
+	}
+
+	HiddenBlade: {
+		DisplayName: 隐匿之刃
+		Tooltip:
+			'''
+			右键向光标位置瞬移一段距离，并获得短暂无敌
+			在短暂无敌期间按右键往回瞬移
+			'''
+	}
+
+	HiddenEnergyBlade: {
+		DisplayName: 隐藏能量刃
+		Tooltip:
+			'''
+			右键向光标位置瞬移一段距离，并获得短暂无敌
+			在短暂无敌期间按右键往回瞬移
+			左键改为连续甩出旋转的能量斩击
+			'''
+	}
+
+	StarCoreStellar: {
+		DisplayName: 星星核心5
+		Tooltip:
+			'''
+			增加20%移动速度
+			增加18防御力
+			增加10%伤害
+			增加15%暴击率
+			无视10防御
+			手持某些星星武器时某些属性提升
+			具有星星核心4的全部效果
+			具有冰冻护盾的全部效果
+			'''
+	}
+
+	StarCoreStellarGOD: {
+		DisplayName: 星星核心5·超级模式
+		Tooltip:
+			'''
+			具有星星核心5的全部效果
+			生命上限提升700点
+			防御额外提升20点
+			每秒生命恢复提升10点
+			获得30%伤害减免
+			'''
+	}
+
+	StarCoreFast: {
+		DisplayName: 星星核心极速版
+		Tooltip:
+			'''
+			极大地提高移速上限
+			只具有基础星星核心功能
+			高速度时可以撞击敌人造成伤害
+			'''
+	}
+
+	StarCoreFastPro: {
+		DisplayName: 极速星星核心
+		Tooltip:
+			'''
+			使移速上限进一步提升
+			大幅降低武器伤害和攻速、暴击率
+			根据速度获得防御力和伤害减免
+			撞击敌人可以回复少量血量
+			'''
+	}
+
+	Influence: {
+		DisplayName: 影响
+		Tooltip:
+			'''
+			可悲的生命偶然因为星星的力量而变成了怪物
+			似乎还有其它怪物...
+			'''
+	}
+
+	StarLance: {
+		DisplayName: 星星骑枪
+		Tooltip:
+			'''
+			可能可以配合极速星星核心使用
+			但是效果不佳
+			'''
+	}
+
+	StarLanceThrow: {
+		DisplayName: 星星骑枪·错误投掷
+		Tooltip:
+			'''
+			错误的代码导致的奇异攻击方式
+			伤害高得离谱
+			或许可以超越神明
+			'''
+	}
+
+	StarLaserCannon: {
+		// DisplayName: Star Laser Cannon
+		// Tooltip: ""
+	}
+
+	StellarJavelin: {
+		DisplayName: 星星标枪
+		Tooltip: 破晓之光的升级版
+	}
+
+	StellarRepeater: {
+		DisplayName: 星星连弩
+		Tooltip:
+			'''
+			箭飞行速度惊人
+			但是耗弹量惊人...
+			'''
+	}
+
+	StellarSniper: {
+		DisplayName: 星辉狙击枪
+		Tooltip:
+			'''
+			射弹暴击率固定为50%
+			但是超过50%的部分每1%转化为5%暴击伤害(最高550%)
+			比较神秘的是，它并不消耗弹药
+			开赌吧
+			'''
+	}
+
+	Accelerate: {
+		DisplayName: 加速
+		Tooltip:
+			'''
+			某个虫子的尾巴
+			接触到了星星的力量之后获得了生命
+			然而它只会冲刺
+			'''
+	}
+
+	StarWingUltimate: {
+		DisplayName: 超级星星翅膀
+		Tooltip:
+			'''
+			更高的性能
+			按住shift提高水平减速度
+			装备星辉盾牌时同时禁用星辉盾牌的冲刺
+			飞的更高...
+			'''
+	}
+
+	StellarDashShield: {
+		DisplayName: 星辉盾牌
+		Tooltip:
+			'''
+			双击方向键冲刺穿过敌人并造成伤害，期间全程无敌
+			冲刺命中敌人短暂提升伤害
+			在击败某个BOSS后可以向上或者向下冲刺
+			'''
+	}
+
+	BlueShield: {
+		DisplayName: 蓝盾
+		Tooltip:
+			'''
+			受到伤害的50%以2倍扣除魔力抵消，每30秒上限180
+			禁用魔力药水，魔力回复有70%概率失效
+			魔法伤害-150%
+			获得伤害加成，与蓝量亏损成正比(最多30%)
+			'''
+	}
+
+	AutoAimDevice: {
+		DisplayName: 自动瞄准器
+		Tooltip:
+			'''
+			按特定按键（默认Z键）开关自动瞄准，伤害-40%
+			优先锁定血量最高的BOSS（无视距离）
+			无BOSS时瞄准附近的最近敌人并预判速度
+			预判提前量可以在模组配置里面调整
+			'''
+	}
+
+	StellarArrow: {
+		DisplayName: 星辉箭
+		Tooltip: 命中时召唤额外星星攻击敌人
+	}
+
+	StellarLightBullet: {
+		DisplayName: 星光弹
+		Tooltip: 命中时附加星星碎甲
+	}
+
+	XxX: {
+		DisplayName: 未知
+		Tooltip:
+			'''
+			你知道吗，聚合体实际上应该是蠕虫的外观...
+			然而战斗仓促，它没有完全释放它的力量就被打败了
+			...
+			但是现在的这个又是什么...？
+			'''
+	}
+
+	XxXJavelin: {
+		DisplayName: 未知奇异标枪
+		Tooltip:
+			'''
+			由未知的力量诞生的神秘标枪
+			当敌人身上插满标枪后，新的标枪会引爆所有已有标枪
+			一次性结算所有剩余伤害
+			'''
+	}
+
+	Rebirth: {
+		DisplayName: 重生
+		Tooltip:
+			'''
+			某个眼球怪物因为星星的力量重获新生
+			看起来这力量的用途好像很多
+			似乎还有其它怪物重生了...
+			'''
+	}
+
+	MarsFlame: {
+		DisplayName: 火星
+		Tooltip:
+			'''
+			喷射高能星辉火焰，消耗凝胶
+			火焰穿透敌人并施加狱火
+			'''
+	}
+
+	Eruption: {
+		DisplayName: 喷发
+		Tooltip:
+			'''
+			在自身中心引爆，并向四周甩出火射弹
+			其中 3 组必定朝光标方向发射
+			另有 6 发朝随机方向飞出
+			'''
+	}
+
+	StarShortsword: {
+		DisplayName: 星短剑
+		Tooltip:
+			'''
+			攻击方式和原版短剑一样
+			首次命中敌人时向它甩出 6 发散射的超级星星射弹
+			'''
+	}
+
+	FlyingEye: {
+		DisplayName: 飞行眼
+		Tooltip: 星辉回旋镖，最多同时扔出20个
+	}
+
+	StarLaser: {
+		DisplayName: 星辉激光
+		Tooltip:
+			'''
+			长按蓄力后持续发射高能激光
+			远程武器，松手即停
+			'''
+	}
+
+	StellarClaw: {
+		DisplayName: 星星爪
+		Tooltip: 伤害极高，但是范围极小
+	}
+
+	MutantEyePet: {
+		DisplayName: 异变眼球照明宠物
+		Tooltip: 小眼球
+	}
+
+	MutantEyeRelic: {
+		DisplayName: 异变魔眼圣物
+		Tooltip: ""
+	}
+
+	MutantEyeTreasureBag: {
+		DisplayName: 异变魔眼宝藏袋
+		Tooltip: ""
+	}
+
+	MutantEyeTrophy: {
+		DisplayName: 异变魔眼纪念章
+		Tooltip: ""
+	}
+
+	StarReconstructor: {
+		DisplayName: 星星重构器
+		Tooltip: 用于制作高级星辉物品
+	}
+
+	RecallDevice: {
+		DisplayName: 局部有限回溯器
+		Tooltip:
+			'''
+			记录5秒移动路径，结束后自动倒带并恢复状态
+			倒带期间减伤50%
+			'''
+	}
+
+	LegendaryStarArmor: {
+		DisplayName: 传奇星星护甲
+		Tooltip:
+			'''
+			增加15%伤害
+			增加10%暴击率
+			套装效果：死亡满血复活获得星星力量入侵BUFF
+			'''
+	}
+
+	TestSwingSword: {
+		DisplayName: 奇异星剑
+		Tooltip: 特殊的攻击方式
+	}
+
+	Pillar: {
+		Tooltip:
+			'''
+			星星的力量凝聚出来一根类似于四柱的怪物
+			其本质与四柱不同
+			'''
+		DisplayName: 柱
+	}
+
+	StarRusherGun: {
+		Tooltip:
+			'''
+			87%不消耗弹药
+			射速最快的枪，射出的子弹可以连成直线
+			'''
+		DisplayName: 星辉冲刺者枪
+	}
+
+	Energy: {
+		DisplayName: 能量
+		Tooltip: ""
+	}
+
+	TestSlashBlade: {
+		// DisplayName: Test Slash Blade
+		// Tooltip: ""
+	}
+
+	TestRiftStaff: {
+		// DisplayName: Test Rift Staff
+		// Tooltip: ""
+	}
+}
+
+Projectiles: {
+	StarSwordProjectile.DisplayName: 星剑射弹
+	StarAttack.DisplayName: 星星攻击
+	StarShoot.DisplayName: 星星射击
+	StarShootEndless.DisplayName: 星星射击·无限
+	StarSwordProjectile2.DisplayName: 星剑射弹2
+	StarSwordSwingEnergy.DisplayName: 星剑挥舞能量
+	StarShootMagic.DisplayName: 魔术星星射击
+	StarSwordSwingEnergyOfFusionStarSword.DisplayName: 炽热星剑挥舞能量
+	StarSwordSwingEnergyOfUniverse.DisplayName: 宇宙挥舞能量
+	StarSwordUniverseStar.DisplayName: 宇宙星星射弹
+	BlackHoleProjectile.DisplayName: 黑洞射弹
+	StarDustHostile.DisplayName: 五角星星射弹
+	StellarCorePetProjectile.DisplayName: 星星聚合体宠物
+	StarBurstProjectile.DisplayName: 星爆射弹
+	StarSwordSwingEnergyOfBurst.DisplayName: 星爆挥舞能量
+	StarShortswordProjectile.DisplayName: 星短剑突刺
+	StarBurstSecondary.DisplayName: 星爆次生弹
+	StellarDaggerProjectile.DisplayName: 小星星
+	StellarArrowProjectile.DisplayName: 星星箭
+	StellarArrowShard.DisplayName: 星星箭爆射
+	StellarCannonProjectile.DisplayName: 一级星星加农射弹
+	StellarCannonSecondary.DisplayName: 次级星星加农射弹
+	StellarCannonTertiary.DisplayName: 三级星星加农射弹
+	FireballCannonProjectile.DisplayName: 火球炮射弹
+	FireballDamageProjectile.DisplayName: 火球灼烧
+	GodCannonShot.DisplayName: 终极导弹
+	BlackHoleLaunched.DisplayName: 黑洞飞行射弹
+	QuasarBlast.DisplayName: 类星体爆发
+	QuasarFragment.DisplayName: 类星体碎片
+	QuasarProjectile.DisplayName: 类星体射弹
+	QuasarSwingEnergy.DisplayName: 类星挥舞能量
+	HiddenEnergyShot.DisplayName: 隐藏能量
+	InvisibleEnergyShot.DisplayName: 隐形能量
+	HiddenEnergyWhipProj.DisplayName: 隐能鞭
+	HiddenBladeDashEffect.DisplayName: 居合斩特效
+	HiddenEnergyBladeSlash.DisplayName: 能量斩击
+	HiddenEnergyWhipFragment.DisplayName: 隐能碎片
+	// StellarSlimeStar.DisplayName: Stellar Slime Star
+	// ParrySwordVisual.DisplayName: Parry Sword Visual
+	// StellarBeingProj.DisplayName: Stellar Being Proj
+	// StarLanceProjectile.DisplayName: Star Lance Projectile
+	// StarLanceThrownProjectile.DisplayName: Star Lance Thrown Projectile
+	// StarLaserHoldout.DisplayName: Star Laser Holdout
+	// StarLaserShot.DisplayName: Star Laser Shot
+	// StarLaserCannonHoldout.DisplayName: Star Laser Cannon Holdout
+	// StellarJavelinProjectile.DisplayName: Stellar Javelin Projectile
+	// XxXJavelinProjectile.DisplayName: Xx X Javelin Projectile
+	// StellarRepeaterBolt.DisplayName: Stellar Repeater Bolt
+	// StellarSniperHoldout.DisplayName: Stellar Sniper Holdout
+	// StellarSniperShot.DisplayName: Stellar Sniper Shot
+	// StellarSniperTrail.DisplayName: Stellar Sniper Trail
+	// DashImpactShockwave.DisplayName: Dash Impact Shockwave
+	// BlackHoleCannonHoldout.DisplayName: Black Hole Cannon Holdout
+	// ChaosCodexHoldout.DisplayName: Chaos Codex Holdout
+	// MarsFlameSpark.DisplayName: Mars Flame Spark
+	// FlyingEyeProjectile.DisplayName: Flying Eye Projectile
+	// MutantEyePetProjectile.DisplayName: Mutant Eye Pet Projectile
+	// StellarAmmoArrow.DisplayName: Stellar Ammo Arrow
+	TestSwingProj.DisplayName: 测试挥砍投射物
+	EruptionBlast.DisplayName: 喷发爆炸
+	// CircularStarProj.DisplayName: Circular Star Proj
+	StellarBoulder.DisplayName: 星辉巨石
+	// StellarMeteorWarning.DisplayName: Stellar Meteor Warning
+	// StellarPillarHook.DisplayName: Stellar Pillar Hook
+	// StarRodStar.DisplayName: Star Rod Star
+	// StellarDestroyerStar.DisplayName: Stellar Destroyer Star
+	// StellarDestroyerWarnBeam.DisplayName: Stellar Destroyer Warn Beam
+	// SmartRamStar.DisplayName: Smart Ram Star
+	// SmartShootStar.DisplayName: Smart Shoot Star
+	// SmartStarShot.DisplayName: Smart Star Shot
+	// TestSlashProjectile.DisplayName: Test Slash Projectile
+	// RiftLineProjectile.DisplayName: Rift Line Projectile
+	// LightOrbImpact.DisplayName: Light Orb Impact
+	// LightOrbProjectile.DisplayName: Light Orb Projectile
+	// StellarLightBulletProjectile.DisplayName: Stellar Light Bullet Projectile
+	// StellarSharpBulletProjectile.DisplayName: Stellar Sharp Bullet Projectile
+}
+
+Buffs: {
+	HiddenEnergyMarkDebuff: {
+		DisplayName: 隐能侵蚀
+		Description: 受到近战或召唤伤害+20%，被近战或召唤命中会生成隐能碎片
+	}
+
+	StarDefenseDebuff: {
+		DisplayName: 星星碎甲
+		Description: 防御力减半再减10，每秒损失少量生命
+	}
+
+	StarHotDefenseDebuff: {
+		DisplayName: 炽热星星碎甲
+		Description: 防御力减半再减10，每秒损失大量生命
+	}
+
+	StarGatherCooldown: {
+		DisplayName: 星星收集冷却
+		Description: 今天已经使用过星星收集器了
+	}
+
+	BlackHole: {
+		DisplayName: 黑洞吞噬
+		Description: 防御归零，每秒损失巨额生命
+	}
+
+	StellarCorePetBuff: {
+		DisplayName: 小星星聚合体
+		Description: 一只小小的星星聚合体跟着你
+	}
+
+	DominationSummonBuff: {
+		DisplayName: 统御召唤
+		Description: 统御水晶正把星星套装的两颗星星转化为召唤物
+	}
+
+	TrueUniverseBuff: {
+		DisplayName: 类星体爆发
+		Description: 攻击方式全部切换为类星体形态
+	}
+
+	TrueUniverseCooldownBuff: {
+		DisplayName: 宇宙之力冷却中
+		Description: 无法再次开启类星体爆发
+	}
+
+	ParryCooldownBuff: {
+		DisplayName: 格挡冷却中
+		Description: 无法使用格挡
+	}
+
+	RecallReadyBuff: {
+		DisplayName: 回溯记录中
+		Description: 正在记录移动路径，结束后自动倒带
+	}
+
+	QuasarDebuff: {
+		DisplayName: 类星体辐射
+		Description: 防御归零，每秒巨额伤害
+	}
+
+	TrueUniverseReadyBuff: {
+		// DisplayName: Universe Force Ready
+		// Description: Quasar Burst is ready
+	}
+
+	MutantEyePetBuff: {
+		DisplayName: 小异变眼球
+		Description: 一只小小的异变魔眼跟着你
+	}
+
+	StarInvasionBuff: {
+		DisplayName: 星星力量入侵
+		Description: 伤害+10%，持续流失生命
+	}
+}
+
+GuideChat: {
+	Chat1: 星辉收集器每天只能使用一次，可以获取星星。
+	Chat2: 坠落之星中蕴含着强大的能量，我知道很多强大装备的配方。
+	Chat3: 击败月亮领主之后，似乎一些力量会被释放出来。
+	Chat4: 地下生成了新的矿石，似乎与坠落之星有关。
+	Chat5: 虽然这些星星力量想要上天，但是不能让它们这么做。
+	Chat6: 你听说过星辉冲刺者吗？它速度极快，可以使用星星核心的极速版本应对。
+	Chat7: 你知道星星人吗，它是一个强大的怪物。
+	Chat8: 你听说过异变魔眼吗？击败它或许能解锁很多新的东西…
+	Chat9: 似乎星星聚合体还没有彻底死去，你可以试着白天召唤它。
+}
+
+Configs: {
+	StarGodSwordConfig: {
+		DisplayName: 星星模组配置
+
+		EnableSuperCrit: {
+			Label: 启用超暴击效果
+			Tooltip: 关闭后，超暴击效果将完全失效(只是本模组的)
+		}
+
+		SuperCritOnModWeapons: {
+			Label: 对本模组武器生效
+			Tooltip: 本模组的武器仍会触发超暴击
+		}
+
+		SuperCritOnVanillaWeapons: {
+			Label: 对原版武器生效
+			Tooltip: 原版 Terraria 武器仍会触发超暴击
+		}
+
+		SuperCritOnAllWeapons: {
+			Label: 对全部武器生效
+			Tooltip: 包括其它模组的武器；默认关闭，开启后范围最大
+		}
+
+		EnableLegendaryRevive: {
+			Label: 启用传奇星星复活
+			Tooltip: 关闭后，传奇星星套装不再死亡满血复活，套装效果文本也会同步隐藏复活说明
+		}
+
+		VanillaHPMultiplier: {
+			// Label: Vanilla H P Multiplier
+			// Tooltip: ""
+		}
+
+		VanillaDamageMultiplier: {
+			// Label: Vanilla Damage Multiplier
+			// Tooltip: ""
+		}
+
+		NormalHPMultiplier: {
+			// Label: Normal H P Multiplier
+			// Tooltip: ""
+		}
+
+		BossHPMultiplier: {
+			// Label: Boss H P Multiplier
+			// Tooltip: ""
+		}
+
+		NormalDamageMultiplier: {
+			Label: 普通怪物伤害倍率
+			Tooltip: 仅影响原版非Boss怪物（1~5）
+		}
+
+		BossDamageMultiplier: {
+			Label: Boss伤害倍率
+			Tooltip: 仅影响原版Boss怪物（1~5）
+		}
+
+		EnableDamageTextMerge: {
+			Label: 修改伤害数字数量上限
+			Tooltip: 开启后限制同时显示的伤害数字数量，防止伤害数字过多达到上限
+		}
+
+		MaxDamageText: {
+			Label: 伤害数字数量上限
+			Tooltip: 同时最多显示的伤害数字数量（1~100）
+		}
+
+		NormalHPCoarse: {
+			Label: 普通怪物血量 ×粗调
+			Tooltip: 粗调倍率（1~20），与精调相乘 = 最终倍率
+		}
+
+		NormalHPFine: {
+			Label: 普通怪物血量 ×精调
+			Tooltip: 精调倍率（1~10，步长0.1），与粗调相乘 = 最终倍率
+		}
+
+		BossHPCoarse: {
+			Label: Boss血量 ×粗调
+			Tooltip: 粗调倍率（1~20），与精调相乘 = 最终倍率
+		}
+
+		BossHPFine: {
+			Label: Boss血量 ×精调
+			Tooltip: 精调倍率（1~10，步长0.1），与粗调相乘 = 最终倍率
+		}
+
+		AutoAimKey: {
+			Label: 自动瞄准快捷键
+			Tooltip: 按下切换自动瞄准开关
+		}
+
+		AutoAimLeadBase: {
+			Label: 预判基础帧数
+			Tooltip: 基础提前量（帧），0~20
+		}
+
+		AutoAimLeadPerDistance: {
+			Label: 预判距离系数
+			Tooltip: 每像素距离增加的提前帧数，0~0.05
+		}
+	}
+
+	StarGodSwordClientConfig: {
+		DisplayName: 星星模组客户端配置
+
+		AutoAimKey: {
+			Label: 自动瞄准快捷键
+			Tooltip: 按下切换自动瞄准开关
+		}
+
+		AutoAimLeadBase: {
+			Label: 预判基础帧数
+			Tooltip: 基础提前量（帧），0~20
+		}
+
+		AutoAimLeadPerDistance: {
+			Label: 预判距离系数
+			Tooltip: 每像素距离增加的提前帧数，0~0.05
+		}
+
+		EnableDamageTextMerge: {
+			Label: 修改伤害数字数量上限
+			Tooltip: 开启后限制同时显示的伤害数字数量，防止伤害数字过多达到上限
+		}
+
+		MaxDamageText: {
+			Label: 伤害数字数量上限
+			Tooltip: 同时最多显示的伤害数字数量（1~100）
+		}
+	}
+
+	VanillaDifficultyConfig: {
+		// DisplayName: Vanilla Difficulty Config
+
+		VanillaHPMultiplier: {
+			// Label: Vanilla H P Multiplier
+			// Tooltip: ""
+		}
+
+		VanillaDamageMultiplier: {
+			// Label: Vanilla Damage Multiplier
+			// Tooltip: ""
+		}
+	}
+}
+
+Tiles: {
+	FallenStarOre.MapEntry: 坠星矿
+	FallenStarBarTile.MapEntry: 坠星锭物块
+	StellarRelicTile.MapEntry: 星星聚合体圣物物块
+	StellarTrophyTile.MapEntry: 星星聚合体纪念章物块
+	ArenaBarrier.MapEntry: 场地屏障
+	MutantEyeTrophyTile.MapEntry: 异变魔眼纪念章物块
+	StarReconstructorTile.MapEntry: 星星重构器
+	StellarBoulderTile.MapEntry: 星辉巨石
+}
+
+NPCs: {
+	StellarCore: {
+		DisplayName: 破裂的星星聚合体
+		Bestiary:
+			'''
+			星星的力量汇聚而成
+			被击败之后它的力量又会去向何方？
+			'''
+
+		BossChecklistIntegration: {
+			// EntryName: "{$Mods.TheStarGodSword.NPCs.StellarCore.DisplayName}"
+			// SpawnInfo: Spawn conditions unknown
+		}
+	}
+
+	StellarWormBody.DisplayName: 星星聚合体躯干？
+	StellarWormHead.DisplayName: 旧·星星聚合体
+	StellarWormTail.DisplayName: 星星聚合体尾部？
+	StarMinion.DisplayName: 随星者
+
+	StellarPillar: {
+		DisplayName: 星辉柱
+		Bestiary: 星星的力量凝聚出来的怪物，看起来和星璇柱相似
+	}
+
+	StellarSlime.DisplayName: 星辉史莱姆
+	StellarPillarCharger.DisplayName: 星辉冲锋者
+	StellarPillarGunner.DisplayName: 星辉炮手
+	StellarPillarWarden.DisplayName: 星辉守卫者
+
+	StellarBeing: {
+		DisplayName: 星星人
+		Bestiary:
+			'''
+			受星星聚合体的力量控制的生物
+			已经完全丧失了自我
+			'''
+
+		BossChecklistIntegration: {
+			// EntryName: "{$Mods.TheStarGodSword.NPCs.StellarBeing.DisplayName}"
+			// SpawnInfo: Spawn conditions unknown
+		}
+	}
+
+	StellarBeingMinion.DisplayName: 星星人随从
+
+	StarRusher: {
+		DisplayName: 星辉冲刺者
+
+		BossChecklistIntegration: {
+			// EntryName: "{$Mods.TheStarGodSword.NPCs.StarRusher.DisplayName}"
+			// SpawnInfo: Spawn conditions unknown
+		}
+	}
+
+	StellarWormPhase1.DisplayName: 星星聚合体
+	StellarWormGodBody.DisplayName: 星星聚合体·终极蠕虫躯干
+
+	StellarWormGodHead: {
+		DisplayName: 星星聚合体·终极蠕虫
+		Bestiary:
+			'''
+			星星聚合体本该有的样子
+			之前的星星聚合体不知道为什么被削弱了
+			但是星星聚合体不是死了吗
+			这是什么？
+			'''
+	}
+
+	StellarWormGodTail.DisplayName: 星星聚合体·终极蠕虫尾部
+
+	MutantEye: {
+		DisplayName: 异变魔眼
+		Bestiary:
+			'''
+			一只受星星力量复活的眼球怪物
+			十分强大，可以发射激光
+			'''
+
+		BossChecklistIntegration: {
+			// EntryName: "{$Mods.TheStarGodSword.NPCs.MutantEye.DisplayName}"
+			// SpawnInfo: Spawn conditions unknown
+		}
+	}
+
+	StellarEyeMinion.DisplayName: 星辉魔眼
+
+	HiddenEnergy: {
+		DisplayName: 隐藏能量
+		Bestiary:
+			'''
+			一团几乎不可见的能量
+			只能通过它身旁不断涌出的金色粒子判断它的位置
+			'''
+	}
+
+	HiddenEnergySegment.DisplayName: 隐藏能量
+
+	StellarDestroyerHead: {
+		DisplayName: 星辉探查者
+		Bestiary:
+			'''
+			由无数星辉节肢拼成的机械蠕虫
+			庞大的躯体几乎不惧任何伤害
+			真正暴露在外的只有它的头颅与尾端
+			'''
+	}
+
+	StellarDestroyerBody.DisplayName: 星辉探查者躯干
+	StellarDestroyerTail.DisplayName: 星辉探查者尾部
+	StellarDestroyerRingHead.DisplayName: 星辉探查者环形体
+	StellarDestroyerRingSegment.DisplayName: 星辉探查者环形节
+}
+
+Misc: {
+	StellarCoreFinalAttack: 星星聚合体的核心剧烈震颤，正在聚集最后的能量！
+	StellarCoreLostTarget: 星星聚合体失去了目标...
+	StellarCoreDestroyed: 星星聚合体被摧毁！
+	StellarPowerSpreads: 星星的力量弥漫在地面上，有什么东西产生了。
+	StellarCoreLeftBattle: 星星聚合体离开了战场...
+	StellarWormTheftKnown: 向导窃取星星装备配方之事已被群星知晓
+	StellarWormWillDescends: 星星的集合体降临！
+	StarGathererUsedToday: 今天已经收集过星辉了，请明天再来！
+	StarGathererCollected: 你收集了 {0} 颗坠落之星！明天才能再次使用。
+	StarCallerNightOnly: 只能在夜晚使用！
+	StarCallerAlreadyExists: 星星聚合体已经存在！
+	FallenStarOreAlreadyGenerated: 坠星矿已经生成过了。
+	FallenStarOreGenerated: 融于大地的星星重新汇聚！坠星矿已生成
+	StellarPillarSpawned: 星星的力量在海岸边凝聚成了一根星辉柱！
+	StellarPillarLanded: 星辉柱自天际降临
+	StellarPillarSummoned: 一根星辉柱自天际降临
+	StellarPillarAlreadyExists: 星辉柱已经存在！
+	StellarPillarWaveSpawned: 星辉柱召来了它的星辉护卫！
+	StellarPillarDestroyed: 星辉柱被摧毁了！
+	StellarPillarLeashed: 星辉柱离开了
+	StellarPillarShieldDown: 星辉柱的护盾破裂了！
+	StellarPillarShieldRegen: 星辉柱的护盾重新凝聚...
+	StellarPillarShieldProgress: 护盾 {0}/{1}
+	StellarPillarMeteorRain: 星辉柱唤来了流星雨！
+	StellarBeingLostTarget: 星星人离开了战场...
+	StellarBeingDestroyed: 星星人被击败了！
+	StellarBeingAlreadyExists: 星星人已经存在！
+	StellarBeingFinal: 星星人释放了最后的力量！！
+	StarRusherApproaches: 一只星辉掠食者从星空中俯冲而下！
+	StarRusherLeftBattle: 星辉掠食者离开了战场...
+	StarRusherDestroyed: 星辉掠食者被斩杀了！
+	StarRusherAlreadyExists: 星辉掠食者已经存在！
+	StellarWormGodLeftBattle: 好像有什么东西离开了…
+	MutantEyeAlreadyExists: 异变魔眼已经存在！
+	HiddenEnergyUndergroundOnly: 共鸣星星只能在地下或洞穴深处使用！
+	HiddenEnergyAlreadyExists: 隐藏能量已经存在！
+	HiddenEnergyLeftBattle: 隐藏能量离开了战场...
+	StellarDestroyerAwakened: 星辉探查者从地底钻出！
+	StellarDestroyerAlreadyExists: 星辉探查者已经存在！
+	StellarDestroyerLeftBattle: 星辉探查者钻回了地底...
+	AutoAimOn: 自动瞄准: 开启
+	AutoAimOff: 自动瞄准: 关闭
+}
+
+ArmorSet: {
+	StarTravel:
+		'''
+		增加6%所有伤害
+		[c/FFD700:造成伤害时召唤星星攻击敌人]
+		'''
+	FollowingTheStars:
+		'''
+		增加8%所有伤害
+		[c/FFD700:自动召唤星辰攻击附近敌人]
+		'''
+	StarHood:
+		'''
+		增加11%所有伤害
+		[c/FFD700:自动召唤星辰攻击附近敌人]
+		'''
+	StarArmor:
+		'''
+		增加23%所有伤害
+		[c/FFD700:造成伤害时召唤星星攻击敌人]
+		[c/FFD700:自动召唤星辰攻击附近敌人]
+		'''
+	StarShining:
+		'''
+		增加10%所有伤害
+		[c/FFD700:造成伤害时召唤星星攻击敌人]
+		[c/FFD700:自动召唤星辰攻击附近敌人]
+		'''
+	TrueStar:
+		'''
+		增加30%所有伤害
+		[c/FFD700:造成伤害时召唤星星攻击敌人]
+		[c/FFD700:自动召唤星辰攻击附近敌人]
+		'''
+	LegendaryStar:
+		'''
+		增加40%所有伤害，死亡满血复活获得星星力量入侵
+		[c/FFD700:造成伤害时召唤星星攻击敌人]
+		[c/FFD700:自动召唤星辰攻击附近敌人]
+		'''
+	LegendaryStarNoRevive:
+		'''
+		增加40%所有伤害
+		[c/FFD700:造成伤害时召唤星星攻击敌人]
+		[c/FFD700:自动召唤星辰攻击附近敌人]
+		'''
+	MagicEnergyCrystalAuto: 魔能转化：魔法伤害变为原来的{0}%，增加{1}%魔法暴击率
+	MagicEnergyCrystalCoop: 魔能转化：减少{0}%魔力消耗，增加{1}最大魔力
+	BloodCrystalLife: 增加{0}点生命上限
+	PrecisionCrystalRanged: 远程伤害增加{0}%
+	PrecisionCrystalCrit: 远程暴击率增加{0}%
+	DominationCrystalRam: 统御转化：自动星星变为智能撞击星星
+	DominationCrystalShoot: 统御转化：协同星星变为智能射击星星
+	DominationCrystalMinionSlots: 仆从数量上限增加{0}个
+	DominationCrystalSummonDamage: 召唤伤害增加{0}%
+}
+
+DamageClasses.MeleeSummonHybrid.DisplayName: 近战/召唤伤害

@@ -1,0 +1,70 @@
+星星装备
+
+向导给你带来了许多有关星星的装备配方，谁也不知道这些配方是哪来的。
+
+这是一个以"星星"为主题的全面内容扩展模组，主要内容在月亮领主后。
+
+主要流程信息可以问向导获取，或者拿着星星问向导配方
+
+═══════════════════════════════════
+  ✨ 大致内容
+═══════════════════════════════════
+
+  • 15+ 剑，有些特效包括挥舞能量剑气、格挡、“黑洞”
+  • 手枪、机枪、弓弩、加农炮、狙击枪、喷火器、激光等远程武器
+  • 较为特殊的多个护甲套装。
+  • 星星核心系列饰品合成树，集成多种原版效果。
+  • 蓝盾、自动瞄准器、回溯器等特色饰品。
+  • 星星翅膀、星辉盾牌等强力饰品。
+  • 星星聚合体、星星人、星辉冲刺者、异变魔眼等 额外 Boss 挑战
+  • 月后坠星矿、可调原版敌人数值、可调伤害数字上限等机制
+
+═══════════════════════════════════
+  💡 注意
+═══════════════════════════════════
+坠星矿需要击败月亮领主后生成。
+法师召唤师相关武器装备正在制作。
+
+欢迎反馈和建议！
+
+
+Star Equipment
+
+The Guide brings you recipes for star-themed gear. No one knows where they come from.
+
+A "star"-themed comprehensive content expansion mod. Main content is post-Moon Lord.
+
+Ask the Guide for progression info, or bring him stars to ask about recipes.
+
+═══════════════════════════════════
+  ✨ Overview
+═══════════════════════════════════
+
+  • 15+ swords - some with swing energy slash beams, parry, and "black holes"
+  • Ranged weapons: handguns, miniguns, bows/crossbows, cannons, sniper rifles, flamethrowers, lasers, and more
+  • Several distinctive armor sets
+  • Star Core accessory crafting tree integrating various vanilla effects
+  • Unique accessories: Blue Shield, Auto Aim Device, Recall Device, and more
+  • Powerful accessories: Star Wings, Stellar Dash Shield, and more
+  • Extra boss challenges: Stellar Core, Stellar Being, Star Rusher, Mutant Eye, and more
+  • Post-Moon Lord Fallen Star Ore, adjustable vanilla enemy stats, adjustable damage number cap, and more
+
+═══════════════════════════════════
+  💡 Note
+═══════════════════════════════════
+Fallen Star Ore generates after defeating the Moon Lord.
+Mage/Summoner gear is not done yet.
+
+Feedback and suggestions welcome!
+
+═══════════════════════════════════
+  📝 素材说明 / Credits
+═══════════════════════════════════
+部分素材基于 Terraria 原版贴图修改，版权归 Re-Logic 所有，本模组与 Re-Logic 无隶属关系。
+部分贴图基于 tModLoader 的 ExampleMod（MIT License，Copyright 2019 tModLoader Team）修改。
+完整说明见源码仓库的 THIRD-PARTY-NOTICES.txt。
+
+Some assets are modified from Terraria's original textures; all rights belong to Re-Logic.
+This mod is not affiliated with Re-Logic.
+Some textures are based on tModLoader's ExampleMod (MIT License, Copyright 2019 tModLoader Team).
+See THIRD-PARTY-NOTICES.txt in the source repository for details.

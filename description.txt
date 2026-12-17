@@ -1,0 +1,41 @@
+星星装备 —— 星辰主题模组
+
+新增内容：
+- 15+ 星辰近战剑，含刀光剑气、追踪星弹、右键格挡与爆发
+- 10+ 星辰枪械，含转轮机枪系列、狙击枪
+- 星辰弓、连弩、加农炮等远程武器
+- 星辉冲刺盾：双击冲刺穿透敌人，全程无敌
+- 4 套护甲（星之旅→真·星辰），套装触发自动星星攻击
+- 星星核心饰品系列，集成泰拉靴/冰冻护盾，含上帝模式变体
+- 月后坠星矿与坠星锭
+- Boss 挑战：星星聚合体（含蠕虫阶段）、星星人、星辉冲刺者
+- 武器缩放、高速撞击等特殊机制
+
+后续内容开发中。
+
+Star Equipment —— A Star-Themed Mod
+
+New content:
+- 15+ star melee swords with slash beams, homing stars, parry & burst modes
+- 10+ star firearms including minigun variants, sniper, super-crit mechanic
+- Star bow, repeater, cannons, and God Cannon
+- Stellar Dash Shield: double-tap dash through enemies, full invincibility
+- 4 armor sets (Star Travel → True Star), set bonus auto-star attacks
+- Star Core accessory line, integrates Terraspark/Frozen Shield, God Mode variants
+- Post-Moon Lord Fallen Star Ore & Bars
+- Bosses: Stellar Core (with worm phase), Stellar Being, Stellar Pillar event
+- Super-crit, weapon scaling, high-speed ramming, and more
+
+More content in development.
+
+═══════════════════════════════════
+  📝 素材说明 / Credits
+═══════════════════════════════════
+部分素材基于 Terraria 原版贴图修改，版权归 Re-Logic 所有，本模组与 Re-Logic 无隶属关系。
+部分贴图基于 tModLoader 的 ExampleMod（MIT License，Copyright 2019 tModLoader Team）修改。
+完整说明见源码仓库的 THIRD-PARTY-NOTICES.txt。
+
+Some assets are modified from Terraria's original textures; all rights belong to Re-Logic.
+This mod is not affiliated with Re-Logic.
+Some textures are based on tModLoader's ExampleMod (MIT License, Copyright 2019 tModLoader Team).
+See THIRD-PARTY-NOTICES.txt in the source repository for details.
