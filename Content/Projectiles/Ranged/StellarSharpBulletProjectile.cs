@@ -21,6 +21,7 @@ namespace TheStarGodSword.Content.Projectiles.Ranged
     ///   ⑤ 身后 3 段残影拖尾
     /// 命中：由 LightOrbImpact 播放冲击光效（不放全屏闪，避免费眼）。
     /// </summary>
+    [Autoload(false)]   // 测试用，发布时停用；恢复时删掉这一行
     public class StellarSharpBulletProjectile : ModProjectile
     {
         // ---------------- 可调参数 ----------------

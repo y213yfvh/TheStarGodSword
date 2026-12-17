@@ -9,6 +9,7 @@ namespace TheStarGodSword.Content.Items.Weapons.Melee
     /// 试验杖：现在用来生成尖头子弹形光弹 StellarSharpBulletProjectile（会造成伤害，便于看命中特效）。
     /// 合成：1 个木头 + 工作台。
     /// </summary>
+    [Autoload(false)]   // 测试用，发布时停用；恢复时删掉这一行
     public class TestRiftStaff : ModItem
     {
         public override void SetDefaults()

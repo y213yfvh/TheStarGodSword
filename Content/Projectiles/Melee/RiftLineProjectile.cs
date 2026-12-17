@@ -20,6 +20,7 @@ namespace TheStarGodSword.Content.Projectiles.Melee
     ///  ⑤ 角度滞后的暗残影  ⑥ 白芯  ⑦ 刀尖星芒
     /// 外加生成瞬间的粒子 + 轻屏幕闪 + 轻震屏。
     /// </summary>
+    [Autoload(false)]   // 测试用，发布时停用；恢复时删掉这一行
     public class RiftLineProjectile : ModProjectile
     {
         private const string CrescentPath =
